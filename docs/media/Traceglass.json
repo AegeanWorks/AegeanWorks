@@ -8,18 +8,18 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:e8ee0537adea48a019f3471591393e37aa52528927cbb7f6994a326b7186b916",
-    "commit": "30e70502bd7250157f85ed1e887982463452348c",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Traceglass/30e70502bd7250157f85ed1e887982463452348c/assets/logo.svg"
+    "commit": "0c2372e253a21ffd5af9bb4c2af10275a0aa9f05",
+    "taken_at": "2026-11-30",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Traceglass/0c2372e253a21ffd5af9bb4c2af10275a0aa9f05/assets/logo.svg"
   },
   "preview": {
-    "src": "media/Traceglass/social-preview.webp",
+    "src": "media/Traceglass/social-preview.svg",
     "alt": "Traceglass social preview",
-    "width": 1200,
-    "height": 600,
-    "digest": "sha256:b132a69a8583e4cf2f19eeacc6c493730e82ae2577733c0148b7b4b5e9454e18",
-    "commit": "30e70502bd7250157f85ed1e887982463452348c",
-    "taken_at": "2026-11-23",
-    "generated": true
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:3d7aca773b59cd1e90bb7394891ee48eda7e33c4613b8f10ac0dbe63a873efe3",
+    "commit": "0c2372e253a21ffd5af9bb4c2af10275a0aa9f05",
+    "taken_at": "2026-11-30",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Traceglass/0c2372e253a21ffd5af9bb4c2af10275a0aa9f05/assets/social-preview.svg"
   }
 }

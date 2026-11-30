@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:3ebbb3ba5176310bb50b8c961d79df1aba1522dafb46563945dbbec59e2ddc3d",
-    "commit": "6ce187388da879161ed9c1db3f34b7c22f17d393",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Noesis/6ce187388da879161ed9c1db3f34b7c22f17d393/assets/logo.svg"
+    "commit": "dee1d43d21249f59dd7e32efdf0dbb8b69c697f1",
+    "taken_at": "2026-11-30",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Noesis/dee1d43d21249f59dd7e32efdf0dbb8b69c697f1/assets/logo.svg"
   },
   "preview": {
     "src": "media/Noesis/social-preview.svg",
@@ -17,9 +17,9 @@
     "width": 1280,
     "height": 640,
     "digest": "sha256:f6b26fbaa5c668e779036f77f5fe9540d055ba8ab34b951ebe9c8d610e891836",
-    "commit": "6ce187388da879161ed9c1db3f34b7c22f17d393",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Noesis/6ce187388da879161ed9c1db3f34b7c22f17d393/assets/social-preview.svg"
+    "commit": "dee1d43d21249f59dd7e32efdf0dbb8b69c697f1",
+    "taken_at": "2026-11-30",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Noesis/dee1d43d21249f59dd7e32efdf0dbb8b69c697f1/assets/social-preview.svg"
   },
   "screenshots": [
     {
