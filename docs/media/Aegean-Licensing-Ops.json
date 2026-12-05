@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "repo": "Aegean-Licensing-Ops",
+  "logo": {
+    "src": "media/Aegean-Licensing-Ops/logo.webp",
+    "alt": "Aegean-Licensing-Ops logo",
+    "width": 256,
+    "height": 256,
+    "digest": "sha256:ebe5fe2d6d7aae0ed9e5c89d01fcd1a1ecd742b17d90d2b41f497e3cb9c4b889",
+    "commit": "143b8899e739b53361f510ac528940c9131928b4",
+    "taken_at": "2026-12-05",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Aegean-Licensing-Ops/143b8899e739b53361f510ac528940c9131928b4/assets/logo.jpg"
+  },
+  "preview": {
+    "src": "media/Aegean-Licensing-Ops/social-preview.webp",
+    "alt": "Aegean-Licensing-Ops social preview",
+    "width": 1200,
+    "height": 600,
+    "digest": "sha256:78ca7ec2fea81620c865ea77d6f2cb10a058d3010ac0ece58dcc7a253cb6769c",
+    "commit": "143b8899e739b53361f510ac528940c9131928b4",
+    "taken_at": "2026-12-05",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Aegean-Licensing-Ops/143b8899e739b53361f510ac528940c9131928b4/assets/social-preview.png"
+  },
+  "screenshots": [
+    {
+      "src": "media/Aegean-Licensing-Ops/2026-10-28-ui.webp",
+      "alt": "Aegean-Licensing-Ops interface at 2026-10-28",
+      "caption": "Aegean-Licensing-Ops interface at 2026-10-28",
+      "commit": "89b0c12a195dc5b95d37ee6214421ee79c06d612",
+      "taken_at": "2026-10-28",
+      "viewport": "1440x900",
+      "width": 1200,
+      "height": 750,
+      "digest": "sha256:bf292d4a44a7fcb50a19bb5bf42ca26d047ab96438c0730eefdd8ef275901fc0"
+    },
+    {
+      "src": "media/Aegean-Licensing-Ops/2026-11-03-ui.webp",
+      "alt": "Aegean-Licensing-Ops register at 2026-11-03",
+      "caption": "Authenticated register from the self-tokenizing capture (temp key, temp session): five fixture certificates with Verify/Edit/Revoke plus the issue form. The 10-28 shot shows the same UI without its token.",
+      "commit": "159348387cfc36cdee044dad00718e6aaaac9cf9",
+      "taken_at": "2026-11-03",
+      "viewport": "1440x900",
+      "width": 1200,
+      "height": 750,
+      "digest": "sha256:5dfb4dd5faab95de988d36ede0e4dd463351652def3331d2a10ffb746e920f63"
+    }
+  ]
+}
