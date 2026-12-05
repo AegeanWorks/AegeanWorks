@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "repo": "Crucible",
+  "logo": {
+    "src": "media/Crucible/logo.svg",
+    "alt": "Crucible logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:cc7b64a25485a24042dfc0305f18c6bb53ac1d4fddbeeecdbf86926ba6ca8b82",
+    "commit": "5cf6f64af272c636116d67fc65aecbbaf046e1c2",
+    "taken_at": "2026-12-05",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Crucible/5cf6f64af272c636116d67fc65aecbbaf046e1c2/assets/logo.svg"
+  },
+  "preview": {
+    "src": "media/Crucible/social-preview.svg",
+    "alt": "Crucible social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:524bb0c3f213a79718e3ad2556c309ba04ade8ed81be6652fe720b1910f9c629",
+    "commit": "5cf6f64af272c636116d67fc65aecbbaf046e1c2",
+    "taken_at": "2026-12-05",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Crucible/5cf6f64af272c636116d67fc65aecbbaf046e1c2/assets/social-preview.svg"
+  },
+  "screenshots": []
+}
