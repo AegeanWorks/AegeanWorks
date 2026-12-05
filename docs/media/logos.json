@@ -6,6 +6,11 @@
       "width": 256,
       "height": 256
     },
+    "Aegean-Licensing-Ops": {
+      "src": "media/Aegean-Licensing-Ops/logo.webp",
+      "width": 256,
+      "height": 256
+    },
     "Aegean-Reforge": {
       "src": "media/Aegean-Reforge/logo.webp",
       "width": 256,
@@ -35,6 +40,11 @@
       "src": "media/Aldervale/logo.webp",
       "width": 256,
       "height": 256
+    },
+    "Anvil": {
+      "src": "media/Anvil/logo.svg",
+      "width": 512,
+      "height": 512
     },
     "Assay": {
       "src": "media/Assay/logo.webp",
@@ -93,6 +103,11 @@
     },
     "Compat-Sample-UI": {
       "src": "media/Compat-Sample-UI/logo.svg",
+      "width": 512,
+      "height": 512
+    },
+    "Crucible": {
+      "src": "media/Crucible/logo.svg",
       "width": 512,
       "height": 512
     },
