@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "repo": "Anvil",
+  "logo": {
+    "src": "media/Anvil/logo.svg",
+    "alt": "Anvil logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:04172d8bca6c6786305a2cd5d7c98e4a8adf31b0bf9122999cd35a1fd19e1cef",
+    "commit": "61bde0f88d39eb88bbdc1dd1afb3654cf62c3474",
+    "taken_at": "2026-12-05",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Anvil/61bde0f88d39eb88bbdc1dd1afb3654cf62c3474/assets/logo.svg"
+  },
+  "preview": {
+    "src": "media/Anvil/social-preview.svg",
+    "alt": "Anvil social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:a7250ad51a0b99e69f942789d4d6a7c39080903f2fd6509cbd0e7e681aab624b",
+    "commit": "61bde0f88d39eb88bbdc1dd1afb3654cf62c3474",
+    "taken_at": "2026-12-05",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Anvil/61bde0f88d39eb88bbdc1dd1afb3654cf62c3474/assets/social-preview.svg"
+  },
+  "screenshots": []
+}
