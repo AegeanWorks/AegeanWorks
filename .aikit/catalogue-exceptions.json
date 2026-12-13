@@ -27,6 +27,15 @@
       "approved_at": "2026-12-13",
       "expires_at": "2027-12-13",
       "evidence": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "repo": "Aegean-Licensing-Ops",
+      "kind": "omit",
+      "reason": "Private, proprietary licensing operations; not a public catalogue project.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-13",
+      "expires_at": "2027-12-13",
+      "evidence": "https://github.com/AegeanWorks/Aegean-Licensing-Ops"
     }
   ]
 }

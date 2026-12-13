@@ -871,7 +871,7 @@ def command_check(args: argparse.Namespace) -> int:
                 problems.append(f"{name}: screenshot {index} commit is not a SHA: {shot['commit']!r}")
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(shot.get("taken_at", ""))):
                 problems.append(f"{name}: screenshot {index} taken_at is not a date")
-    known = {repo["name"].lower() for repo in load_repos()}
+    known = {repo["name"].lower() for repo in load_repos()} | {name.lower() for name in no_artwork} | {name.lower() for name in excluded}
     for extra in sorted(MEDIA.glob("*.json")):
         if extra.name != "logos.json" and extra.stem.lower() not in known:
             problems.append(f"{extra.name}: not a catalogue repository")

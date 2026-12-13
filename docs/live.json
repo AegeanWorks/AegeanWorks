@@ -8,21 +8,22 @@
       "description": "A neon light-routing puzzle: rotate mirrors and splitters, fold beams through portals, and charge every receiver across three episodes.",
       "available": true,
       "mode": "browser",
-      "path": "live/prism-relay/9dee6cbcfb83/index.html",
+      "path": "live/prism-relay/17b4b5a32c5a/index.html",
       "source_url": "https://github.com/AegeanWorks/Prism-Relay",
       "version": "0.3.0",
-      "commit": "9dee6cbcfb83d6a86a15553d04e9323aa58a4d2f",
-      "updated": "2026-11-08",
+      "commit": "17b4b5a32c5a3abadf2a750f2cc6a180bb71f41b",
+      "updated": "2026-12-05",
       "license": "AGL-1.1",
       "license_path": "live/prism-relay/LICENSE",
       "digest": "sha256:8c5bad1b34d2194be6736590a2698fc46d5ee2b1acd587e2e7f6b046c9e03f76",
       "builds": [
+        "live/prism-relay/17b4b5a32c5a/index.html",
         "live/prism-relay/9dee6cbcfb83/index.html",
-        "live/prism-relay/e04a546c6adf/index.html",
-        "live/prism-relay/6d0340722fd3/index.html"
+        "live/prism-relay/e04a546c6adf/index.html"
       ],
       "logo": "media/Prism-Relay/logo.webp",
-      "dossier": "project.html?repo=Prism-Relay"
+      "dossier": "project.html?repo=Prism-Relay",
+      "archived": true
     },
     {
       "slug": "weft",
@@ -31,21 +32,22 @@
       "description": "A zero-dependency thread-routing puzzle: connect matching spools, fill every cell of the loom, and restore the tapestry across eighteen chambers.",
       "available": true,
       "mode": "browser",
-      "path": "live/weft/1c129d20c0c1/index.html",
+      "path": "live/weft/ab0dc36a25b3/index.html",
       "source_url": "https://github.com/AegeanWorks/Weft",
       "version": "0.9.0",
-      "commit": "1c129d20c0c1bf5a905efb6b21c29301fd264306",
-      "updated": "2026-11-08",
+      "commit": "ab0dc36a25b3fa19366523cccbec81b283b37950",
+      "updated": "2026-12-05",
       "license": "AGL-1.1",
       "license_path": "live/weft/LICENSE",
-      "digest": "sha256:e1fa47666d51f5538ce5fe73d15832e679cc702b6f57ba6b777ba858d59a71f4",
+      "digest": "sha256:e791b1db775686322f30b2fd605d74eaa275d24751705d46535625b3f46eafa8",
       "builds": [
+        "live/weft/ab0dc36a25b3/index.html",
         "live/weft/1c129d20c0c1/index.html",
-        "live/weft/70be138d19b6/index.html",
-        "live/weft/ab7d87790a81/index.html"
+        "live/weft/70be138d19b6/index.html"
       ],
       "logo": "live/weft/logo.webp",
-      "dossier": ""
+      "dossier": "",
+      "archived": true
     },
     {
       "slug": "iris",
@@ -54,21 +56,22 @@
       "description": "A neon color-mixing puzzle: route red, green and blue beams through rotating mirrors and dye cells, blend exact hues, and light every receiver across three episodes.",
       "available": true,
       "mode": "browser",
-      "path": "live/iris/21bf21ecd578/index.html",
+      "path": "live/iris/7c8c8db53be0/index.html",
       "source_url": "https://github.com/AegeanWorks/Iris",
       "version": "0.2.0",
-      "commit": "21bf21ecd5781f5d771b433a8fced8038e1a8e29",
-      "updated": "2026-11-08",
+      "commit": "7c8c8db53be06ccb903273103f309f808c9b9c48",
+      "updated": "2026-12-05",
       "license": "AGL-1.1",
       "license_path": "live/iris/LICENSE",
       "digest": "sha256:459806df4571f807803b8b43d87d64f301f509cf42a0cd4137a05554ba6fe405",
       "builds": [
+        "live/iris/7c8c8db53be0/index.html",
         "live/iris/21bf21ecd578/index.html",
-        "live/iris/ec935a25916c/index.html",
-        "live/iris/e3249c68b6ba/index.html"
+        "live/iris/ec935a25916c/index.html"
       ],
       "logo": "live/iris/logo.svg",
-      "dossier": ""
+      "dossier": "",
+      "archived": true
     },
     {
       "slug": "tessera",
@@ -77,21 +80,22 @@
       "description": "A seamless pattern studio: compose geometric tiles in the browser, tune every line, and export crisp editable SVG.",
       "available": true,
       "mode": "browser",
-      "path": "live/tessera/a6300798ddbc/index.html",
+      "path": "live/tessera/836141aefe92/index.html",
       "source_url": "https://github.com/AegeanWorks/Tessera",
       "version": "0.7.19",
-      "commit": "a6300798ddbc6b1f63bce7a0ed0bc98fea026286",
-      "updated": "2026-11-08",
+      "commit": "836141aefe92dc5c43f689a87a6c66986f5bb6e0",
+      "updated": "2026-12-05",
       "license": "AL-1.1",
       "license_path": "live/tessera/LICENSE",
       "digest": "sha256:b78be1b70de6dd73a9f18ff5a803985bf1ff029796cd7a051dc74e837a84b0b2",
       "builds": [
+        "live/tessera/836141aefe92/index.html",
         "live/tessera/a6300798ddbc/index.html",
-        "live/tessera/f42ff86ef03e/index.html",
-        "live/tessera/7703f3add7fd/index.html"
+        "live/tessera/f42ff86ef03e/index.html"
       ],
       "logo": "live/tessera/logo.svg",
-      "dossier": ""
+      "dossier": "",
+      "archived": true
     },
     {
       "slug": "meridian",
@@ -100,21 +104,22 @@
       "description": "A zero-dependency time zone meeting planner that runs entirely in the browser: add people and cities, compare every local hour side by side, find the overlap that works for everyone, then share it as a link or a calendar file.",
       "available": true,
       "mode": "browser",
-      "path": "live/meridian/52832939c7ab/index.html",
+      "path": "live/meridian/809f68092267/index.html",
       "source_url": "https://github.com/AegeanWorks/Meridian",
       "version": "0.1.1",
-      "commit": "52832939c7abc2944ffffdb11452343b8bee7e4e",
-      "updated": "2026-11-08",
+      "commit": "809f6809226768218250359959596e4608839176",
+      "updated": "2026-12-05",
       "license": "AL-1.1",
       "license_path": "live/meridian/LICENSE",
       "digest": "sha256:944ffa5afa8e35432b19cc41e5a364cd91d9c899e788209baf8605e14545a9f8",
       "builds": [
+        "live/meridian/809f68092267/index.html",
         "live/meridian/52832939c7ab/index.html",
-        "live/meridian/c30b93f7c6e0/index.html",
-        "live/meridian/06d9da7f1dd3/index.html"
+        "live/meridian/c30b93f7c6e0/index.html"
       ],
       "logo": "media/Meridian/logo.webp",
-      "dossier": "project.html?repo=Meridian"
+      "dossier": "project.html?repo=Meridian",
+      "archived": true
     },
     {
       "slug": "palette",
@@ -144,20 +149,22 @@
       "description": "A daily visual perception gauntlet: one tile in every grid is a shade, a size, or an angle off. Find it before the clock runs out.",
       "available": true,
       "mode": "browser",
-      "path": "live/afterimage/0d09efdce02e/index.html",
+      "path": "live/afterimage/1eced7876959/index.html",
       "source_url": "https://github.com/AegeanWorks/Afterimage",
       "version": "1.0.0",
-      "commit": "0d09efdce02ecaac29e5d78a083a7b0d2b8e55e1",
-      "updated": "2026-11-08",
+      "commit": "1eced78769596d11e2f11de420cbc183069682ed",
+      "updated": "2026-12-05",
       "license": "AGL-1.1",
       "license_path": "live/afterimage/LICENSE",
       "digest": "sha256:8a7a633bde93845ba0dce197c09c7e3e7e70bf56857acd9546a03e9a48a70844",
       "builds": [
+        "live/afterimage/1eced7876959/index.html",
         "live/afterimage/0d09efdce02e/index.html",
         "live/afterimage/f54037486845/index.html"
       ],
       "logo": "live/afterimage/logo.svg",
-      "dossier": "project.html?repo=Afterimage"
+      "dossier": "project.html?repo=Afterimage",
+      "archived": true
     },
     {
       "slug": "orrery",
@@ -166,18 +173,18 @@
       "description": "A precision n-body gravity studio in the browser: nine ready-made scenarios, symplectic integration with optional 1PN relativistic corrections, collisions, orbital elements and conserved-quantity telemetry. Bit-exact port of the Python engine.",
       "available": true,
       "mode": "browser",
-      "path": "live/orrery/68fc506919e5/index.html",
+      "path": "live/orrery/4f3ee45363ec/index.html",
       "source_url": "https://github.com/AegeanWorks/Orrery",
       "version": "1.0.0",
-      "commit": "68fc506919e5b6e41bd8dfcb1280e8f53efae5e6",
-      "updated": "2026-11-14",
+      "commit": "4f3ee45363eca7c5d6c12337f47b87563f1a2e08",
+      "updated": "2026-12-05",
       "license": "ASL-1.1",
       "license_path": "live/orrery/LICENSE",
       "digest": "sha256:d4c0e445c2e76bffe1d3dee7d42adf85539ea54884af9c5a0dbbb3a7caff7783",
       "builds": [
+        "live/orrery/4f3ee45363ec/index.html",
         "live/orrery/68fc506919e5/index.html",
-        "live/orrery/84d6300a5fdd/index.html",
-        "live/orrery/75bcc0fbab57/index.html"
+        "live/orrery/84d6300a5fdd/index.html"
       ],
       "logo": "media/Orrery/logo.webp",
       "dossier": "project.html?repo=Orrery",
