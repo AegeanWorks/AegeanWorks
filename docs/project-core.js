@@ -258,7 +258,7 @@ export function normalizeMedia(raw, repoName) {
 
 /* Repositories in this list are intentionally not public. The dossier copy is
    public, so its "View repository" and README links must not lead to a 404. */
-export const PRIVATE_REPOS = new Set(["AIKit"]);
+export const PRIVATE_REPOS = new Set(["AIKit", "Dustline"]);
 
 export function isPrivateRepo(repo) {
   if (!repo || typeof repo !== "object") return false;

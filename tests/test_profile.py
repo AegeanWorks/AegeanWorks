@@ -13,6 +13,13 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from catalogue_exceptions import (
+    excluded_repos,
+    load as load_catalogue_exceptions,
+    no_artwork_repos,
+)
 
 PUBLIC_REPOS = {
     "Aegean-Licensing",
@@ -88,8 +95,17 @@ PUBLIC_REPOS = {
     "Compat-Sample-Headless",
     "Compat-Sample-UI",
     "Harness",
+    "Harness-Lab",
     "Traceglass",
+    "Anvil",
+    "Thinking-Core",
+    "Forgebench",
+    "Reelwright",
+    "CardMon",
+    "Crucible",
 }
+
+PRIVATE_REPOS = {"AIKit", "Dustline"}
 
 CATEGORY_LABELS = {
     "ai": "AI &amp; Agents",
@@ -135,6 +151,49 @@ class ProfileIntegrityTests(unittest.TestCase):
         readme_path = ROOT / "README.md"
         self.assertTrue(readme_path.is_file())
         self.assertGreater(len(read_readme()), 100)
+
+    def test_catalogue_exceptions_are_valid_and_current(self):
+        data = load_catalogue_exceptions()
+        self.assertTrue(data["omitted_tags"])
+        self.assertEqual(
+            {record["repo"] for record in data["exceptions"]},
+            set().union(
+                data["external_site"], data["omit"], data["no_artwork"]
+            ),
+        )
+        for record in data["exceptions"]:
+            with self.subTest(repo=record["repo"]):
+                self.assertTrue(record["approved_by"])
+                self.assertTrue(record["evidence"].startswith("https://"))
+                self.assertIn(record["kind"], {"external_site", "omit", "no_artwork"})
+
+    def test_external_site_and_omit_repos_stay_out_of_this_catalogue(self):
+        excluded = excluded_repos(load_catalogue_exceptions())
+        metadata = {repo["name"] for repo in read_metadata()["repositories"]}
+        readme = read_readme()
+        html = read_site()
+        for name in sorted(excluded):
+            with self.subTest(repo=name):
+                self.assertNotIn(name, metadata)
+                self.assertNotIn(name, PUBLIC_REPOS)
+                self.assertNotIn(f"| [{name}](", readme)
+                self.assertNotIn(
+                    f'data-repo-url="https://github.com/AegeanWorks/{name}"', html
+                )
+
+    def test_no_artwork_exception_does_not_require_media(self):
+        exempt = no_artwork_repos(load_catalogue_exceptions())
+        logos = json.loads(
+            (ROOT / "docs" / "media" / "logos.json").read_text(encoding="utf-8")
+        )["logos"]
+        for name in sorted(exempt):
+            with self.subTest(repo=name):
+                self.assertNotIn(name, logos)
+                manifest = ROOT / "docs" / "media" / f"{name}.json"
+                self.assertFalse(
+                    manifest.exists(),
+                    f"{name}: a no_artwork exception carries no media manifest",
+                )
 
     def test_readme_sections_present(self):
         text = read_readme()
@@ -198,7 +257,7 @@ class ProfileIntegrityTests(unittest.TestCase):
         linked = set(
             re.findall(r"https://github\.com/AegeanWorks/([A-Za-z0-9._-]+)", read_readme())
         )
-        self.assertEqual(linked, PUBLIC_REPOS)
+        self.assertEqual(linked, PUBLIC_REPOS - PRIVATE_REPOS)
 
     def test_license_matches_the_aikit_family(self):
         license_path = ROOT / "LICENSE"
@@ -766,7 +825,7 @@ class ProfileIntegrityTests(unittest.TestCase):
                 primary = re.search(r'<nav class="site-nav".*?</nav>', (docs / name).read_text(encoding="utf-8"), re.S)
                 self.assertNotIn(">Editor</a>", primary.group(0))
         sitemap = (docs / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("https://aegeanworks.github.io/AegeanWorks/editor.html", sitemap)
+        self.assertIn("https://aegeanworks.studio/editor.html", sitemap)
         webmanifest = json.loads((docs / "site.webmanifest").read_text(encoding="utf-8"))
         shortcut_urls = {shortcut["url"] for shortcut in webmanifest["shortcuts"]}
         self.assertIn("/editor.html", shortcut_urls)
@@ -985,12 +1044,17 @@ class ProfileIntegrityTests(unittest.TestCase):
             self.assertEqual(module._digest(files, root), "sha256:" + expected.hexdigest())
 
     def test_portfolio_cards_use_repository_logos(self):
+        exceptions = load_catalogue_exceptions()
+        exempt = no_artwork_repos(exceptions)
+        excluded = excluded_repos(exceptions)
         index = (ROOT / "docs" / "media" / "logos.json").read_text(encoding="utf-8")
         data = json.loads(index)
         self.assertEqual(data["schema"], 1)
-        self.assertEqual(set(data["logos"]), PUBLIC_REPOS)
+        self.assertEqual(set(data["logos"]), PUBLIC_REPOS - exempt)
+        self.assertFalse(excluded & set(data["logos"]))
         for name, entry in data["logos"].items():
             with self.subTest(repo=name):
+                self.assertNotIn(name, exempt)
                 self.assertTrue((ROOT / "docs" / entry["src"]).is_file(), entry["src"])
                 manifest_file = ROOT / "docs" / "media" / f"{name}.json"
                 if manifest_file.is_file():
@@ -1194,7 +1258,7 @@ class ProfileIntegrityTests(unittest.TestCase):
                 self.assertIn(link, not_found)
         sitemap = (docs / "sitemap.xml").read_text(encoding="utf-8")
         for page in ("security.html", "privacy.html", "accessibility.html", "play.html"):
-            self.assertIn(f"https://aegeanworks.github.io/AegeanWorks/{page}", sitemap)
+            self.assertIn(f"https://aegeanworks.studio/{page}", sitemap)
 
     def test_csp_script_hashes_match_the_inline_scripts(self):
         # The script-src hashes are hand-maintained; this keeps the rotation honest:
@@ -1261,10 +1325,10 @@ class ProfileIntegrityTests(unittest.TestCase):
         self.assertTrue(fields["Contact"].startswith("mailto:"))
         self.assertEqual(
             fields["Canonical"],
-            "https://aegeanworks.github.io/AegeanWorks/.well-known/security.txt",
+            "https://aegeanworks.studio/.well-known/security.txt",
         )
         self.assertEqual(
-            fields["Policy"], "https://aegeanworks.github.io/AegeanWorks/security.html"
+            fields["Policy"], "https://aegeanworks.studio/security.html"
         )
         self.assertRegex(fields["Expires"], r"^\d{4}-\d{2}-\d{2}T")
         self.assertGreaterEqual(fields["Expires"][:10], "2027-10-27")
@@ -1598,7 +1662,7 @@ class ProfileIntegrityTests(unittest.TestCase):
             html,
         )
         self.assertNotIn("Thirty-three repositories, all public.", html)
-        self.assertIn("Every project repository below is public.", read_readme())
+        self.assertIn("Every project repository below is public unless marked [PRIVATE]", read_readme())
 
     def test_site_license_tiers_link_to_canonical_texts(self):
         html = read_site()
@@ -1703,7 +1767,7 @@ class ProfileIntegrityTests(unittest.TestCase):
         organization = nodes["Organization"]
         website = nodes["WebSite"]
         self.assertEqual(organization["name"], "AegeanWorks")
-        self.assertEqual(organization["url"], "https://aegeanworks.github.io/AegeanWorks/")
+        self.assertEqual(organization["url"], "https://aegeanworks.studio/")
         self.assertIn("https://github.com/AegeanWorks", organization["sameAs"])
         self.assertEqual(website["publisher"]["@id"], organization["@id"])
         self.assertEqual(website["inLanguage"], "en")
@@ -1731,7 +1795,7 @@ class ProfileIntegrityTests(unittest.TestCase):
         self.assertIn("User-agent: *", robots)
         self.assertIn("Sitemap: https://aegeanworks.studio/sitemap.xml", robots)
         sitemap = (docs / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("<loc>https://aegeanworks.github.io/AegeanWorks/</loc>", sitemap)
+        self.assertIn("<loc>https://aegeanworks.studio/</loc>", sitemap)
         self.assertIsNotNone(ET.fromstring(sitemap))
 
     def test_social_image_has_the_expected_dimensions(self):
@@ -1994,10 +2058,7 @@ class ProfileIntegrityTests(unittest.TestCase):
         html = read_site()
         blocks = re.findall(r'<a class="project reveal".*?</a>', html, re.S)
         self.assertEqual(len(blocks), len(PUBLIC_REPOS))
-        omitted = {
-            "aikit", "python", "source-available",
-            "aikit-integrated", "aegeanworks", "aegean-license",
-        }
+        omitted = set(load_catalogue_exceptions()["omitted_tags"])
         for repo in read_metadata()["repositories"]:
             with self.subTest(repo=repo["name"]):
                 marker = f'data-repo-url="https://github.com/AegeanWorks/{repo["name"]}"'
@@ -2021,14 +2082,17 @@ class ProfileIntegrityTests(unittest.TestCase):
     def test_readme_atlas_matches_github_metadata(self):
         rows = dict(
             re.findall(
-                r"\| \[([^\]]+)\]\(https://github\.com/AegeanWorks/[^)]+\) \| ([^|]+) \|",
+                r"\| \[([^\]]+)\]\([^)]+\) \| ([^|]+) \|",
                 read_readme(),
             )
         )
         self.assertEqual(set(rows), PUBLIC_REPOS)
         for repo in read_metadata()["repositories"]:
             with self.subTest(repo=repo["name"]):
-                self.assertEqual(rows[repo["name"]].strip(), repo["description"].strip())
+                text = rows[repo["name"]].strip()
+                if text.startswith("[PRIVATE] "):
+                    text = text[len("[PRIVATE] "):]
+                self.assertEqual(text, repo["description"].strip())
 
     def test_verify_page_is_linked_and_complete(self):
         index = read_site()
@@ -2153,7 +2217,7 @@ class ProfileIntegrityTests(unittest.TestCase):
         for repo in repositories:
             with self.subTest(repo=repo["name"]):
                 self.assertIn(
-                    "https://aegeanworks.github.io/AegeanWorks/project.html?repo=" + repo["name"],
+                    "https://aegeanworks.studio/project.html?repo=" + repo["name"],
                     locs,
                 )
         self.assertEqual(len(locs), 7 + len(repositories))
@@ -2161,7 +2225,7 @@ class ProfileIntegrityTests(unittest.TestCase):
     def test_sitemap_lists_the_verify_page(self):
         sitemap = (ROOT / "docs" / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn(
-            "<loc>https://aegeanworks.github.io/AegeanWorks/verify.html</loc>", sitemap
+            "<loc>https://aegeanworks.studio/verify.html</loc>", sitemap
         )
         self.assertIsNotNone(ET.fromstring(sitemap))
 

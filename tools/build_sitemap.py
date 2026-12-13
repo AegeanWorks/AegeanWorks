@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://aegeanworks.github.io/AegeanWorks/"
+BASE = "https://aegeanworks.studio/"
 STATIC = (
     ("", "2026-10-27", "monthly", "1.0"),
     ("editor.html", "2026-10-30", "monthly", "0.9"),

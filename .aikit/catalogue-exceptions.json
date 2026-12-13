@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "omitted_tags": [
+    "aikit",
+    "python",
+    "source-available",
+    "aikit-integrated",
+    "aegeanworks",
+    "aegean-license"
+  ],
+  "exceptions": [
+    {
+      "repo": "Merklock",
+      "kind": "external_site",
+      "site": "merklock",
+      "reason": "Merklock has its own dossier site.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-13",
+      "expires_at": "2027-12-13",
+      "evidence": "https://github.com/AegeanWorks/Merklock"
+    },
+    {
+      "repo": "t3code",
+      "kind": "omit",
+      "reason": "External fork of pingdotgg/t3code; not an original studio project.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-13",
+      "expires_at": "2027-12-13",
+      "evidence": "https://github.com/pingdotgg/t3code"
+    }
+  ]
+}

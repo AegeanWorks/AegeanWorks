@@ -1,9 +1,9 @@
 {
-  "source": "GitHub API /users/AegeanWorks/repos",
-  "captured_at": "2026-11-22",
+  "captured_at": "2026-12-13",
   "profile": {
-    "name": "AegeanWorks",
     "description": "AegeanWorks - an independent studio building local-first AI systems, cognitive tooling, and computational research.",
+    "homepage": "https://aegeanworks.studio/",
+    "name": "AegeanWorks",
     "topics": [
       "ai",
       "aikit",
@@ -14,14 +14,19 @@
       "portfolio",
       "python",
       "source-available"
-    ],
-    "homepage": "https://aegeanworks.github.io/AegeanWorks/"
+    ]
   },
   "repositories": [
     {
-      "id": 1433083402,
-      "name": "Aegean-Licensing",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Aegean Licensing is integrated into AegeanWorks/AIKit. The Aegean License family (AL, AGL and ASL 1.1), the commercial program and certificate verification now ship as aegean_licensing/ plus licenses/ and COMMERCIAL.md.",
+      "homepage": "",
+      "id": 1433083402,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Aegean-Licensing",
+      "pushed_at": "2026-11-19T20:10:19Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -43,18 +48,18 @@
         "source-available",
         "spdx",
         "verification"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T20:10:19Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1436254574,
-      "name": "Aegean-Reforge",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Aegean Reforge is integrated into AegeanWorks/AIKit. Progressive, evidence-backed Git history auditing and safe repair now ships as reforge/ plus reforge.py.",
+      "homepage": "",
+      "id": 1436254574,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Aegean-Reforge",
+      "pushed_at": "2026-10-28T19:48:15Z",
       "topics": [
         "aegeanworks",
         "ai-agents",
@@ -76,18 +81,18 @@
         "source-available",
         "static-analysis",
         "testing"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-10-28T19:48:15Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1421168214,
-      "name": "AIKit",
+      "archived": false,
+      "default_branch": "main",
       "description": "Crash-resilient governance and delivery gates for AI coding agents: versioned task ledger, commit-level verification, secret scanning and per-project gates. Free for personal use under AL-1.1; commercial use under ACL-1.0.",
+      "homepage": "",
+      "id": 1421168214,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "AIKit",
+      "pushed_at": "2026-11-22T12:55:46Z",
       "topics": [
         "agentic-coding",
         "ai-agents",
@@ -102,18 +107,18 @@
         "python",
         "security",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T12:55:46Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1429321239,
-      "name": "Aldervale",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] ALDERVALE - a 2.5D medieval RPG with three renderers over one engine: a GPU WebGL2 build, a software pixel build and a dense ASCII terminal build.",
+      "homepage": "",
+      "id": 1429321239,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Aldervale",
+      "pushed_at": "2026-11-05T19:01:47Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -135,18 +140,18 @@
         "source-available",
         "terminal-based",
         "terminal-game"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-05T19:01:47Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1431459470,
-      "name": "Assay",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Tamper-evident audit evidence for AI agents.",
+      "homepage": "",
+      "id": 1431459470,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Assay",
+      "pushed_at": "2026-11-16T20:45:01Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -168,18 +173,18 @@
         "source-available",
         "supply-chain-security",
         "tamper-evident"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-16T20:45:01Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1423597808,
-      "name": "Chronos",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Chronos is a lightweight, local-first developer focus and session orchestrator. It helps developers track deep-work sessions, manage micro-milestones, log interruptions, and generate productivity insights with zero external dependencies.",
+      "homepage": "",
+      "id": 1423597808,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Chronos",
+      "pushed_at": "2026-11-15T09:13:03Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -201,18 +206,18 @@
         "terminal-ui",
         "time-tracking",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-15T09:13:03Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1432398612,
-      "name": "Crypt-Crawler",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Tactical turn-based web dungeon crawler with procedural levels, Normal/Hard difficulty, class passives, status combos, per-floor omens, a turn-cost trap search and disarm, mimic chests, a two-way merchant, seed replay, five-slot equipment, side-by-side loot comparison, filterable inventory, a persistent lore codex, branching soul...",
+      "homepage": "",
+      "id": 1432398612,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Crypt-Crawler",
+      "pushed_at": "2026-11-08T14:33:31Z",
       "topics": [
         "aegean-game-license",
         "aegeanworks",
@@ -234,18 +239,18 @@
         "user-interface",
         "web-app",
         "web-game"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T14:33:31Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1423620204,
-      "name": "Cyberpulse",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] CyberPulse is a retro-cyberpunk terminal hacking simulation game designed around empirical behavioral psychology: procedural puzzle nodes, seeded side-subnet hosts, ICE defenses, push-your-luck extraction, persistent career progression and a five-act story campaign, played in the terminal or the Web Cyberdeck.",
+      "homepage": "",
+      "id": 1423620204,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Cyberpulse",
+      "pushed_at": "2026-11-21T20:10:36Z",
       "topics": [
         "aegean-game-license",
         "aegeanworks",
@@ -267,18 +272,18 @@
         "text-based-game",
         "user-interface",
         "web-app"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T20:10:36Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1433650287,
-      "name": "Fluid-Universe",
+      "archived": false,
+      "default_branch": "master",
       "description": "Falsification-first research codebase testing a Z3 circulant origin of the Koide lepton relation, with a separately labelled nematic-fluid UV speculation. Free non-commercial research under ASL-1.1; commercial use under ACL-1.0.",
+      "homepage": "",
+      "id": 1433650287,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Fluid-Universe",
+      "pushed_at": "2026-11-17T16:02:36Z",
       "topics": [
         "aegean-science-license",
         "aegeanworks",
@@ -300,18 +305,18 @@
         "science",
         "source-available",
         "standard-model"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-17T16:02:36Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1431322124,
-      "name": "Fold",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A small 4x4 tile-merge game you run on your own machine: one Python process, a browser page, no third-party dependencies, no account and no network calls. Slide the grid, join matching tiles, and chase 2048. The server owns the rules; the browser only renders the snapshot it returns.",
+      "homepage": "",
+      "id": 1431322124,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Fold",
+      "pushed_at": "2026-11-05T19:46:18Z",
       "topics": [
         "2048",
         "aegean-game-license",
@@ -333,18 +338,18 @@
         "web-app",
         "web-game",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-05T19:46:18Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1431982682,
-      "name": "Gauge",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A zero-dependency terminal ruler for numeric series. gauge reads numbers from arguments, a file or a pipe and draws a sparkline, signed bars, a histogram, a box plot or a compact statistics block. stats --json is the machine surface for another tool.",
+      "homepage": "",
+      "id": 1431982682,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Gauge",
+      "pushed_at": "2026-11-14T11:08:15Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -366,18 +371,18 @@
         "terminal",
         "terminal-ui",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-14T11:08:15Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1427452835,
-      "name": "Lacon",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] An AI that thinks in as few letters as possible, recursively over a long context. Everything is in this project: the alphabet, the budget, the thinker and the recursive engine. No network, no API key, no model weights. The core is standard library only; an optional adapter reads Pebble source when the sibling Pebble project is...",
+      "homepage": "",
+      "id": 1427452835,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Lacon",
+      "pushed_at": "2026-11-15T13:10:10Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -399,18 +404,18 @@
         "token-budget",
         "vowelless",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-15T13:10:10Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1428994367,
-      "name": "Lattice",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A provenance-first research knowledge graph for humans and AI agents. Ingest papers, record claims only with an exact quote and locator, link those claims to research questions, and let agents query a deterministic evidence graph instead of a pile of summaries.",
+      "homepage": "",
+      "id": 1428994367,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Lattice",
+      "pushed_at": "2026-11-07T21:24:36Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -432,18 +437,18 @@
         "source-available",
         "sqlite",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-07T21:24:36Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1427158446,
-      "name": "MemoryReconstruction",
+      "archived": false,
+      "default_branch": "main",
       "description": "A top-down action roguelike about rebuilding a shattered world from lost memories.",
+      "homepage": "",
+      "id": 1427158446,
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "name": "MemoryReconstruction",
+      "pushed_at": "2026-11-17T16:01:32Z",
       "topics": [
         "action-game",
         "action-roguelike",
@@ -465,18 +470,18 @@
         "source-available",
         "typescript",
         "user-interface"
-      ],
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-17T16:01:32Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1440109479,
-      "name": "Meridian",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A zero-dependency time zone meeting planner that runs entirely in the browser: add people and cities, compare every local hour side by side, find the overlap that works for everyone, then share it as a link or a calendar file.",
+      "homepage": "https://aegeanworks.github.io/Meridian/",
+      "id": 1440109479,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Meridian",
+      "pushed_at": "2026-11-08T20:33:25Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -494,18 +499,18 @@
         "timezone",
         "vanilla-javascript",
         "web-app"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T20:33:25Z",
-      "homepage": "https://aegeanworks.github.io/Meridian/",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1428990967,
-      "name": "Mnemo",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A dependency-free, local-first spaced-repetition flashcard CLI. Add what you want to remember, study it on the days the SM-2 algorithm says it is due, and watch the schedule stretch as you recall and compress it when you forget. Everything stays in one readable JSON file on your machine.",
+      "homepage": "",
+      "id": 1428990967,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Mnemo",
+      "pushed_at": "2026-11-15T15:57:29Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -527,18 +532,18 @@
         "study-tools",
         "terminal",
         "terminal-ui"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-15T15:57:29Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1433666867,
-      "name": "Muse",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Prompt-driven AI music creation with an automated listener that scores how well each track fits the theme and can retry using the judge's own suggestions, exposed as a CLI (single tracks or a JSON batch) and Python library.",
+      "homepage": "",
+      "id": 1433666867,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Muse",
+      "pushed_at": "2026-11-22T13:24:18Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -560,18 +565,18 @@
         "python",
         "sound",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T13:24:18Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1159263193,
-      "name": "N1-Engine",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] A local-first, privacy-focused, and scientifically rigorous platform for personal N=1 experimentation.",
+      "homepage": "",
+      "id": 1159263193,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "N1-Engine",
+      "pushed_at": "2026-11-07T21:18:45Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -593,18 +598,18 @@
         "source-available",
         "statistics",
         "user-interface"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-07T21:18:45Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 688693231,
-      "name": "NeuralBeat",
+      "archived": true,
+      "default_branch": "Base",
       "description": "[ARCHIVED] The Ultimate Neuro-Acoustic Desktop Application",
+      "homepage": "",
+      "id": 688693231,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NeuralBeat",
+      "pushed_at": "2026-11-16T12:06:07Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -626,18 +631,18 @@
         "signal-processing",
         "sleep",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-16T12:06:07Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "Base"
+      ]
     },
     {
-      "id": 1152419749,
-      "name": "NeuralDeck",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Your personal, privacy-focused AI assistant for creating Anki flashcards from any document.",
+      "homepage": "",
+      "id": 1152419749,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NeuralDeck",
+      "pushed_at": "2026-11-20T22:36:13Z",
       "topics": [
         "aegean-license",
         "ai-study-assistant",
@@ -659,18 +664,18 @@
         "source-available",
         "study-tool",
         "text-chunking"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-20T22:36:13Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1161451399,
-      "name": "NeuroCore",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] A complete, self-hosted AI agent framework. Visual flow editor · Persistent memory · RAG · Tools · Multi-platform messaging · Community marketplace.",
+      "homepage": "",
+      "id": 1161451399,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NeuroCore",
+      "pushed_at": "2026-11-19T17:12:50Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -692,18 +697,18 @@
         "source-available",
         "tailwindcss",
         "workflow-automation"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T17:12:50Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1168345495,
-      "name": "NeurologyClinicTemplates-TR",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Standardized Turkish anamnesis (patient history) templates for common neurology complaints, helping neurologists, residents and medical students document assessments completely and systematically. Free personal use under AL-1.1; commercial use under ACL-1.0.",
+      "homepage": "",
+      "id": 1168345495,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NeurologyClinicTemplates-TR",
+      "pushed_at": "2026-11-07T21:09:14Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -725,18 +730,18 @@
         "template-library",
         "templates",
         "turkish"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-07T21:09:14Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1164577390,
-      "name": "NeuroOptic",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] NeuroOptic is a research-grade visual oscillator for brainwave entrainment: configurable 1-120 Hz frequencies, hardware-aware safety limits and drift-free phase accumulation.",
+      "homepage": "",
+      "id": 1164577390,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NeuroOptic",
+      "pushed_at": "2026-11-16T19:09:09Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -758,18 +763,18 @@
         "user-interface",
         "visual-oscillator",
         "visual-stimulation"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-16T19:09:09Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1164096075,
-      "name": "NobetWizard",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Nöbet Wizard is a powerful, web-based application built with Python and Streamlit designed to automate the creation of monthly duty rosters (nöbet listesi). It handles complex constraints, personnel preferences, and fair distribution rules to generate optimal schedules in seconds.",
+      "homepage": "",
+      "id": 1164096075,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NobetWizard",
+      "pushed_at": "2026-11-15T10:17:55Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -791,18 +796,18 @@
         "user-interface",
         "web-app",
         "workforce-management"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-15T10:17:55Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1168810433,
-      "name": "NoMoreClutter",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] An intelligent AI-powered desktop application that automatically organizes your files using Large Language Models (LLMs). Say goodbye to cluttered folders and let AI analyze, categorize, and rename your files with smart descriptive names!",
+      "homepage": "",
+      "id": 1168810433,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "NoMoreClutter",
+      "pushed_at": "2026-11-21T11:03:07Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -824,18 +829,18 @@
         "privacy",
         "python",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T11:03:07Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1430292646,
-      "name": "Orrery",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] An N-body gravitational sandbox that runs in your terminal or in your browser. Nine carefully chosen worlds, a symplectic integrator, optional relativity and collision physics, live energy diagnostics, orbit trails, CSV and JSON export, and no dependencies outside the Python standard library.",
+      "homepage": "",
+      "id": 1430292646,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Orrery",
+      "pushed_at": "2026-11-14T18:23:02Z",
       "topics": [
         "aegean-science-license",
         "aegeanworks",
@@ -857,18 +862,18 @@
         "symplectic-integrator",
         "terminal",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-14T18:23:02Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1424866484,
-      "name": "Pebble",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A tiny, dependency-free scripting language: lexer, parser, tree-walking evaluator and REPL. Built as an AIKit evaluation project — the process is under test as much as the code.",
+      "homepage": "",
+      "id": 1424866484,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Pebble",
+      "pushed_at": "2026-11-16T19:56:40Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -890,18 +895,18 @@
         "source-available",
         "tree-walking-interpreter",
         "virtual-machine"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-16T19:56:40Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1432482472,
-      "name": "Photo-Harbor",
+      "archived": false,
+      "default_branch": "master",
       "description": "Self-hosted photo server for Windows: an iPhone sends new photos over home Wi-Fi through Apple Shortcuts, no app needed, and an optional native Android app does the same, with a verified-hash cleanup and a gallery.",
+      "homepage": "",
+      "id": 1432482472,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Photo-Harbor",
+      "pushed_at": "2026-11-17T16:03:01Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -923,18 +928,18 @@
         "user-interface",
         "web-app",
         "windows"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-17T16:03:01Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1430143833,
-      "name": "PNN",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Oral, blood-brain barrier-penetrant agents that soften hypothalamic perineuronal nets to restore insulin signaling in obesity.",
+      "homepage": "",
+      "id": 1430143833,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "PNN",
+      "pushed_at": "2026-11-19T16:51:30Z",
       "topics": [
         "aegean-science-license",
         "aegeanworks",
@@ -956,18 +961,18 @@
         "science",
         "source-available",
         "systems-biology"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T16:51:30Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1424769731,
-      "name": "Primordia",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Primordia is a zero-dependency evolution sandbox: seed a biosphere, run its clock, and watch genomes vary, compete and speciate. A run replays exactly from its seed, and a fossil record keeps the story of what happened.",
+      "homepage": "",
+      "id": 1424769731,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Primordia",
+      "pushed_at": "2026-11-08T15:45:23Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -989,18 +994,18 @@
         "speciation",
         "web-observatory",
         "zero-dependency"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T15:45:23Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1432491414,
-      "name": "Prism-Relay",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A neon light-routing puzzle game: rotate mirrors and splitters, split beams through prisms, fold space through portals, and charge every receiver across four episodes.",
+      "homepage": "https://aegeanworks.studio/play.html?app=prism-relay",
+      "id": 1432491414,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Prism-Relay",
+      "pushed_at": "2026-11-08T10:46:42Z",
       "topics": [
         "aegean-game-license",
         "aegeanworks",
@@ -1022,18 +1027,18 @@
         "user-interface",
         "web-app",
         "web-game"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T10:46:42Z",
-      "homepage": "https://aegeanworks.github.io/AegeanWorks/play.html?app=prism-relay",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1435481274,
-      "name": "Research-Engine",
+      "archived": false,
+      "default_branch": "master",
       "description": "A falsification-first research engine that turns questions into provenance-backed claims, executable kill tests, and auditable verdicts.",
+      "homepage": "",
+      "id": 1435481274,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Research-Engine",
+      "pushed_at": "2026-11-19T20:21:10Z",
       "topics": [
         "aegean-science-license",
         "aegeanworks",
@@ -1055,18 +1060,18 @@
         "research-tools",
         "science",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T20:21:10Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1425198123,
-      "name": "Tally",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A dependency-free, local-first expense ledger for the terminal. Record what you spend, list it, and see where the money went. Everything stays in one readable JSON file on your machine.",
+      "homepage": "",
+      "id": 1425198123,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Tally",
+      "pushed_at": "2026-11-14T19:09:45Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -1088,18 +1093,18 @@
         "python",
         "source-available",
         "terminal"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-14T19:09:45Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1430093692,
-      "name": "Tempo",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A focus timer you run on your own machine: one Python process, a browser page, no dependencies, no account and no network calls. Phases alternate focus and break, and every fourth break is a long one.",
+      "homepage": "",
+      "id": 1430093692,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Tempo",
+      "pushed_at": "2026-11-05T20:36:28Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -1121,18 +1126,18 @@
         "user-interface",
         "web-app",
         "zero-dependency"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-05T20:36:28Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1430194509,
-      "name": "UI-Sandbox",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A small React + Vite surface for exercising AIKit's bounded UI guard. The app is deliberately simple: one screen, token-driven theming, and a labelled control for every interaction.",
+      "homepage": "",
+      "id": 1430194509,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "UI-Sandbox",
+      "pushed_at": "2026-11-05T21:05:12Z",
       "topics": [
         "accessibility",
         "aegean-license",
@@ -1154,23 +1159,23 @@
         "user-interface",
         "vite",
         "web-app"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-05T21:05:12Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
+      "archived": true,
+      "default_branch": "master",
+      "description": "[ARCHIVED] Zero-dependency space flight and exploration simulator: autonomous deep-space fleet, procedural galaxy, Windows cockpit. Free personal play under AGL-1.1; commercial use under ACL-1.0.",
+      "homepage": "",
       "id": 1424192871,
+      "language": "Python",
+      "license": "NOASSERTION",
       "name": "Voidfarer",
-      "description": "A zero-dependency space flight and exploration simulator with an autonomous deep-space fleet, a procedural galaxy and a Windows cockpit: route reactor power, board derelicts, scoop fuel, command drones, fight and trade. Free personal play under AGL-1.1; commercial use under ACL-1.0.",
+      "pushed_at": "2026-12-05T17:26:41Z",
       "topics": [
         "aegean-game-license",
         "aegeanworks",
-        "aikit",
         "aikit-integrated",
+        "archived",
         "commercial-license",
         "drm-free",
         "fleet-management",
@@ -1187,18 +1192,18 @@
         "space-simulation",
         "terminal-game",
         "zero-dependency"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-17T16:03:17Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1440627706,
-      "name": "Palette",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A zero-dependency, Photoshop-style image editor for the browser. Layers, filters, undo/redo and local export; images never leave the device.",
+      "homepage": "https://aegeanworks.studio/play.html?app=palette",
+      "id": 1440627706,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Palette",
+      "pushed_at": "2026-11-21T11:00:46Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1210,18 +1215,18 @@
         "photoshop-alternative",
         "source-available",
         "vanilla-javascript"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T11:00:46Z",
-      "homepage": "https://aegeanworks.github.io/AegeanWorks/play.html?app=palette",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1440704079,
-      "name": "Afterimage",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A visual perception gauntlet with a daily challenge: one tile in every grid is a shade, a size, or an angle off. Installable, offline-capable PWA.",
+      "homepage": "",
+      "id": 1440704079,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Afterimage",
+      "pushed_at": "2026-11-08T19:38:53Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1236,18 +1241,18 @@
         "puzzle",
         "pwa",
         "source-available"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T19:38:53Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1438910678,
-      "name": "Cairn",
+      "archived": false,
+      "default_branch": "main",
       "description": "An agent-first systems language with its own x86-64 backend. Cairn compiles straight to a Windows PE executable: no C compiler, no assembler, no linker, no libc, no runtime library.",
+      "homepage": "",
+      "id": 1438910678,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Cairn",
+      "pushed_at": "2026-11-21T19:04:57Z",
       "topics": [
         "aegean-license",
         "ai-agents",
@@ -1259,18 +1264,18 @@
         "programming-language",
         "source-available",
         "systems-programming"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T19:04:57Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1437561576,
-      "name": "Driftwood",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Offline CLI that ranks code hotspots by combining git churn history with file complexity, so maintainers know where refactoring pays off.",
+      "homepage": "",
+      "id": 1437561576,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Driftwood",
+      "pushed_at": "2026-11-15T18:15:27Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1281,18 +1286,18 @@
         "git",
         "source-available",
         "static-analysis"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-15T18:15:27Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1438052895,
-      "name": "Dupefinder",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Read-only duplicate file finder that groups byte-identical files by size and SHA-256 and reports reclaimable space.",
+      "homepage": "",
+      "id": 1438052895,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Dupefinder",
+      "pushed_at": "2026-11-15T15:30:37Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1310,18 +1315,18 @@
         "source-available",
         "storage-optimization",
         "zero-dependencies"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-15T15:30:37Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1437579529,
-      "name": "Dustline",
+      "archived": false,
+      "default_branch": "main",
       "description": "Dustline: Survivors is a top-down horde-survival shooter in the spirit of Vampire Survivors: an endless procedural world with open combat arenas, auto-firing weapons, seven maps, nineteen mob types plus NetWatch hunters, five rotating bosses with random affixes plus three mega bosses, a dedicated eight-boss Boss Rush mode, a 10-minute OPS...",
+      "homepage": "",
+      "id": 1437579529,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Dustline",
+      "pushed_at": "2026-11-19T20:06:54Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1339,18 +1344,18 @@
         "source-available",
         "survivors-like",
         "web-game"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T20:06:54Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1439420371,
-      "name": "Iris",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A neon color-mixing puzzle: route red, green and blue beams through rotating mirrors and dye cells, blend exact hues, and light every receiver across three episodes.",
+      "homepage": "https://aegeanworks.studio/play.html?app=iris",
+      "id": 1439420371,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Iris",
+      "pushed_at": "2026-11-07T21:31:17Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1363,18 +1368,18 @@
         "puzzle",
         "source-available",
         "vanilla-javascript"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-07T21:31:17Z",
-      "homepage": "https://aegeanworks.github.io/AegeanWorks/play.html?app=iris",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1440764591,
-      "name": "ModelDuck",
+      "archived": false,
+      "default_branch": "master",
       "description": "A local GGUF model server and coding-model tuner: load a model, serve an OpenAI-compatible API, tune it for code. Runs on the CPU or a Vulkan GPU; no cloud account, no telemetry.",
+      "homepage": "",
+      "id": 1440764591,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name": "ModelDuck",
+      "pushed_at": "2026-11-15T09:56:01Z",
       "topics": [
         "aegean-license",
         "ai",
@@ -1390,18 +1395,18 @@
         "openai-compatible",
         "privacy-first",
         "source-available"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushed_at": "2026-11-15T09:56:01Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1440842627,
-      "name": "Pocket-Planner",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A local-first task manager for capturing, prioritizing, and completing work from a fast terminal workflow.",
+      "homepage": "",
+      "id": 1440842627,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Pocket-Planner",
+      "pushed_at": "2026-11-14T19:13:15Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1414,18 +1419,18 @@
         "source-available",
         "task-management",
         "terminal"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-14T19:13:15Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1439051680,
-      "name": "Tessera",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A seamless pattern studio: compose geometric tiles in the browser and export crisp SVG.",
+      "homepage": "https://aegeanworks.studio/play.html?app=tessera",
+      "id": 1439051680,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Tessera",
+      "pushed_at": "2026-11-08T16:01:06Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1439,18 +1444,18 @@
         "svg",
         "web-app",
         "zero-dependency"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T16:01:06Z",
-      "homepage": "https://aegeanworks.github.io/AegeanWorks/play.html?app=tessera",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1438804321,
-      "name": "Weft",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A zero-dependency thread-routing puzzle: connect matching spools, cover every cell across 24 chambers and a daily weave. Read-only portfolio reference.",
+      "homepage": "https://aegeanworks.studio/play.html?app=weft",
+      "id": 1438804321,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Weft",
+      "pushed_at": "2026-11-08T03:08:39Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1464,18 +1469,18 @@
         "source-available",
         "vanilla-javascript",
         "web-game"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-08T03:08:39Z",
-      "homepage": "https://aegeanworks.github.io/AegeanWorks/play.html?app=weft",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1441333204,
-      "name": "ChatDuck",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A fast, local-first web chat UI for any OpenAI-compatible model server, including ModelDuck. It is one static page and a few modules: no build step, no framework, no backend, and no telemetry.",
+      "homepage": "",
+      "id": 1441333204,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "ChatDuck",
+      "pushed_at": "2026-11-14T16:04:03Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1496,18 +1501,18 @@
         "vanilla-javascript",
         "web-app",
         "zero-dependency"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-14T16:04:03Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1442261675,
-      "name": "Atlas",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] An interactive visual knowledge platform for learning material — easy drag-and-drop.",
+      "homepage": "",
+      "id": 1442261675,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Atlas",
+      "pushed_at": "2026-11-19T16:59:23Z",
       "topics": [
         "aikit",
         "data-visualization",
@@ -1517,40 +1522,42 @@
         "science",
         "source-available",
         "visualization"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T16:59:23Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
+      "archived": true,
+      "default_branch": "master",
+      "description": "[ARCHIVED] Game-agnostic 3D engine core in Rust: deterministic headless rendering with an optional wgpu GPU tier, scene graph, meshes, fixed-step simulation, animation, navigation, and audio. No display required for the default engine.",
+      "homepage": "",
       "id": 1441617835,
+      "language": "Rust",
+      "license": "NOASSERTION",
       "name": "Keystone",
-      "description": "A small, game-agnostic 3D engine core in Python: OpenGL 3.3 PBR rendering, scene graph, meshes/OBJ, fixed-step loop, rebindable input, animation, particles, audio, collision, replay, atomic saves, batch planning/merging, and a HUD/profiler overlay with an embedded bitmap font.",
+      "pushed_at": "2026-12-06T05:04:33Z",
       "topics": [
         "3d-engine",
         "aegean-license",
         "aikit",
         "aikit-integrated",
         "commercial-license",
+        "deterministic",
         "game-engine",
-        "opengl",
-        "python",
-        "source-available"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T08:28:14Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+        "headless-rendering",
+        "rust",
+        "source-available",
+        "wgpu"
+      ]
     },
     {
-      "id": 1441392804,
-      "name": "Aegean-TGE",
+      "archived": false,
+      "default_branch": "master",
       "description": "Native Windows hybrid CPU and GPU LLM inference engine in C++20 that treats system RAM and GPU VRAM as one coordinated memory tier.",
+      "homepage": "",
+      "id": 1441392804,
+      "language": "C++",
+      "license": "NOASSERTION",
+      "name": "Aegean-TGE",
+      "pushed_at": "2026-11-22T11:40:03Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1565,18 +1572,18 @@
         "source-available",
         "systems-programming",
         "token-generation"
-      ],
-      "language": "C++",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T11:40:03Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1164218308,
-      "name": "AegeanWorks",
+      "archived": false,
+      "default_branch": "main",
       "description": "AegeanWorks is an independent studio building local-first AI systems, cognitive tooling, and computational research. The work favors small composable parts, inspectable state, and software that still works when the network does not.",
+      "homepage": "https://aegeanworks.studio/",
+      "id": 1164218308,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "AegeanWorks",
+      "pushed_at": "2026-11-22T13:50:41Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -1598,36 +1605,36 @@
         "source-available",
         "user-interface",
         "web-app"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T13:50:41Z",
-      "homepage": "https://aegeanworks.github.io/AegeanWorks/",
-      "archived": false,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1450115348,
-      "name": "Brain",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] A deterministic agent with memory, a planner and a self-model: talk to it in a terminal, or run the ablation and telemetry batteries.",
+      "homepage": "",
+      "id": 1450115348,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Brain",
+      "pushed_at": "2026-11-19T20:04:04Z",
       "topics": [
         "aegean-license",
         "aikit",
         "aikit-integrated",
         "commercial-license",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T20:04:04Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1464478034,
-      "name": "Postbox",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A local webhook inbox with replay. Point a webhook at it, inspect what arrived, then replay it to another target. Zero dependencies, Python 3.10+, localhost only.",
+      "homepage": "",
+      "id": 1464478034,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Postbox",
+      "pushed_at": "2026-11-19T18:22:11Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -1647,18 +1654,18 @@
         "testing",
         "webhook",
         "zero-dependency"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T18:22:11Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1464509467,
-      "name": "Probe",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Local-first capability probe: a falsifiable CLI that runs an inspectable battery of environment checks - filesystem round-trip, shell execution, git state, imports and timing - and writes a verifiable JSON report of what was actually measured.",
+      "homepage": "",
+      "id": 1464509467,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Probe",
+      "pushed_at": "2026-11-19T18:27:34Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1668,18 +1675,18 @@
         "probe",
         "source-available",
         "testing"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T18:27:34Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1464522359,
-      "name": "Trireme",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED]  AIKit development testbed. Trireme is an offline sailing route planner: deterministic shortest-time routing over small sea charts.",
+      "homepage": "",
+      "id": 1464522359,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Trireme",
+      "pushed_at": "2026-11-19T18:57:03Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1688,18 +1695,18 @@
         "commercial-license",
         "rust",
         "source-available"
-      ],
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T18:57:03Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1464538033,
-      "name": "Coda",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Coda is a deterministic, dependency-free Rust sound compiler that turns a small textual score into reproducible stereo WAV audio, with seeded arrangement styles for locally generated music. It is published as a public repository at github.com/AegeanWorks/Coda.",
+      "homepage": "",
+      "id": 1464538033,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Coda",
+      "pushed_at": "2026-11-19T19:08:15Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1710,18 +1717,18 @@
         "music",
         "rust",
         "source-available"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T19:08:15Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1464539000,
-      "name": "Sieve",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Sieve is a zero-dependency, deterministic regular-expression engine and ripgrep-like CLI written in Rust, with inspectable matching, a small pattern language and no network calls.",
+      "homepage": "",
+      "id": 1464539000,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Sieve",
+      "pushed_at": "2026-11-19T20:51:29Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1734,18 +1741,18 @@
         "source-available",
         "text-search",
         "zero-dependency"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-19T20:51:29Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1446602045,
-      "name": "Shooter",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Fast arena shooter on the Keystone engine. Engine owns render/loop/input/serialization (projects/keystone); this package owns state/rules/scene and loads via --game shooter.game:ShooterGame.",
+      "homepage": "",
+      "id": 1446602045,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Shooter",
+      "pushed_at": "2026-11-20T16:50:30Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1760,18 +1767,18 @@
         "python",
         "shooter",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-20T16:50:30Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1466875471,
-      "name": "Neon-Dash",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Neon Dash is a deterministic 3D obstacle-dodger on the Keystone engine: start from a title screen with your run records, pick a difficulty, dodge tall walls and lane-tracking hunter drones, jump low barriers, chain orb combos and near misses, grab shield/slow/magnet power-ups, clear three checkpoints, and defeat the Warden boss...",
+      "homepage": "",
+      "id": 1466875471,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Neon-Dash",
+      "pushed_at": "2026-11-21T19:20:23Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1783,18 +1790,18 @@
         "endless-runner",
         "keystone",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T19:20:23Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1466934949,
-      "name": "Vaultbreak",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Multi-floor 3D relic heist game and live subsystem testbed for the Keystone Engine (projects/keystone): 5 Vault Floors, directional stealth vision cones and acoustic hearing, sweeping security cameras, hackable Security Terminal + TileMap.with_cell secret breach, bouncing EMP/Smoke orbs (resolve_sphere_aabb + ray_sphere), crouch...",
+      "homepage": "",
+      "id": 1466934949,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Vaultbreak",
+      "pushed_at": "2026-11-21T20:40:25Z",
       "topics": [
         "3d-game",
         "aegean-game-license",
@@ -1807,36 +1814,36 @@
         "source-available",
         "stealth",
         "testbed"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T20:40:25Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1461647319,
-      "name": "Atelier",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Local-first agent workspace: multi-conversation chat, file editing, git diffs, terminal, browser preview, and plans in one fast UI for any model API.",
+      "homepage": "",
+      "id": 1461647319,
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "name": "Atelier",
+      "pushed_at": "2026-11-22T08:46:48Z",
       "topics": [
         "agent",
         "ai-coding-agent",
         "al-1-1",
         "license-al-1-1",
         "typescript"
-      ],
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T08:46:48Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1467374423,
-      "name": "Sextant",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Deterministic finite-state-machine verification, replay and golden-trace regression for event-driven code — with zero dependencies and plain-text traces you can review in a diff.",
+      "homepage": "",
+      "id": 1467374423,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Sextant",
+      "pushed_at": "2026-11-22T11:35:04Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1848,18 +1855,18 @@
         "rust",
         "source-available",
         "state-machine"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T11:35:04Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1467382525,
-      "name": "Kiln",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Kiln is a zero-dependency, deterministic Rust CLI that forges reproducible JSON and CSV test fixtures from a tiny typed schema and a seed, so programmers get stable, reviewable test data offline.",
+      "homepage": "",
+      "id": 1467382525,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Kiln",
+      "pushed_at": "2026-11-22T11:39:11Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1875,18 +1882,18 @@
         "test-data",
         "testing",
         "zero-dependency"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T11:39:11Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1467392146,
-      "name": "Knot",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Knot is a zero-dependency C++17 include-graph analyzer for programmers: it parses include directives with an explicit state machine, detects cycles, quantifies transitive header cost, traces the exact include chain that pulls a header in, reports the reverse blast radius of changing a header, diffs a tree against a recorded baseline...",
+      "homepage": "",
+      "id": 1467392146,
+      "language": "C++",
+      "license": "NOASSERTION",
+      "name": "Knot",
+      "pushed_at": "2026-11-22T12:45:16Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -1896,18 +1903,18 @@
         "developer-tools",
         "source-available",
         "static-analysis"
-      ],
-      "language": "C++",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T12:45:16Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1445939442,
-      "name": "Noesis",
+      "archived": false,
+      "default_branch": "master",
       "description": "Noesis: evidence-led cognitive training app",
+      "homepage": "",
+      "id": 1445939442,
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "name": "Noesis",
+      "pushed_at": "2026-11-20T16:39:10Z",
       "topics": [
         "aikit",
         "brain-training",
@@ -1916,18 +1923,18 @@
         "source-available",
         "typescript",
         "web-app"
-      ],
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-20T16:39:10Z",
-      "homepage": "",
-      "archived": false,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1466817339,
-      "name": "Beaconfall",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Beaconfall is a 3D downhill time trial built with Keystone. Drive 400 metres through a pine-lined mountain course, steer around boulders and reach the finish before the clock runs out. No single stationary line avoids every obstacle.",
+      "homepage": "",
+      "id": 1466817339,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Beaconfall",
+      "pushed_at": "2026-11-21T18:03:57Z",
       "topics": [
         "aegean-game-license",
         "aikit",
@@ -1935,18 +1942,18 @@
         "commercial-license",
         "drm-free",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T18:03:57Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1449784080,
-      "name": "Foundry",
+      "archived": true,
+      "default_branch": "main",
       "description": "A Keystone extension for faster game creation. It emits canonical target manifests, deterministic Keystone asset packs that Keystone loads through its real registry, and generic asset packs copied from Shooter that a consumer can install as files plus a digest-verified manifest.",
+      "homepage": "",
+      "id": 1449784080,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Foundry",
+      "pushed_at": "2026-11-21T19:07:03Z",
       "topics": [
         "aegean-license",
         "aegeanworks",
@@ -1965,18 +1972,18 @@
         "quality-assurance",
         "source-available",
         "testing"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-21T19:07:03Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1438378115,
-      "name": "Idea-Catcher",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] Idea Catcher is integrated into AegeanWorks/AIKit. Repository analysis, idea intake and cross-project integration register now ships as idea_catcher/ plus idea_catcher.py.",
+      "homepage": "https://github.com/AegeanWorks/AIKit",
+      "id": 1438378115,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Idea-Catcher",
+      "pushed_at": "2026-10-29T12:17:56Z",
       "topics": [
         "ai-agents",
         "aikit",
@@ -1992,18 +1999,18 @@
         "python",
         "repository-analysis",
         "workflow"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-10-29T12:17:56Z",
-      "homepage": "https://github.com/AegeanWorks/AIKit",
-      "archived": true,
-      "default_branch": "main"
+      ]
     },
     {
-      "id": 1441595253,
-      "name": "Capability-Showcase",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] A polished local-first showcase that demonstrates AI-assisted planning, implementation, testing, and resilient CLI design.",
+      "homepage": "",
+      "id": 1441595253,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Capability-Showcase",
+      "pushed_at": "2026-11-05T19:49:10Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -2012,66 +2019,66 @@
         "commercial-license",
         "developer-tools",
         "source-available"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-11-05T19:49:10Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      ]
     },
     {
-      "id": 1447405429,
-      "name": "Compat-Sample-Headless",
+      "archived": true,
+      "default_branch": "master",
       "description": "[ARCHIVED] Built for AIKit (ADR-315): headless proof sample for the AI-compat drive contract.",
-      "topics": [
-        "aegean-license",
-        "aikit",
-        "aikit-integrated",
-        "commercial-license",
-        "source-available"
-      ],
+      "homepage": "",
+      "id": 1447405429,
       "language": "Python",
       "license": "NOASSERTION",
+      "name": "Compat-Sample-Headless",
       "pushed_at": "2026-11-05T19:13:07Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
-    },
-    {
-      "id": 1447407655,
-      "name": "Compat-Sample-UI",
-      "description": "[ARCHIVED] Built for AIKit (ADR-315): mock UI sample for the AI-compat drive proof, no runnable interface.",
       "topics": [
         "aegean-license",
         "aikit",
         "aikit-integrated",
         "commercial-license",
         "source-available"
-      ],
+      ]
+    },
+    {
+      "archived": true,
+      "default_branch": "master",
+      "description": "[ARCHIVED] Built for AIKit (ADR-315): mock UI sample for the AI-compat drive proof, no runnable interface.",
+      "homepage": "",
+      "id": 1447407655,
       "language": "Python",
       "license": "NOASSERTION",
+      "name": "Compat-Sample-UI",
       "pushed_at": "2026-11-05T19:13:15Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "master"
+      "topics": [
+        "aegean-license",
+        "aikit",
+        "aikit-integrated",
+        "commercial-license",
+        "source-available"
+      ]
     },
     {
-      "id": 1461654698,
-      "name": "Harness",
+      "archived": true,
+      "default_branch": "main",
       "description": "[ARCHIVED] A sandboxed agent harness that turns coding tasks into green test suites with full transcripts and budgets.",
-      "topics": [],
+      "homepage": "",
+      "id": 1461654698,
       "language": "Python",
       "license": "NOASSERTION",
+      "name": "Harness",
       "pushed_at": "2026-11-18T17:17:21Z",
-      "homepage": "",
-      "archived": true,
-      "default_branch": "main"
+      "topics": []
     },
     {
-      "id": 1467611900,
-      "name": "Traceglass",
+      "archived": false,
+      "default_branch": "master",
       "description": "Traceglass is a local Rust terminal workbench for comparing ordered execution traces.",
+      "homepage": "",
+      "id": 1467611900,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Traceglass",
+      "pushed_at": "2026-11-22T13:56:18Z",
       "topics": [
         "aegean-license",
         "aikit",
@@ -2080,13 +2087,188 @@
         "developer-tools",
         "rust",
         "source-available"
-      ],
+      ]
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Fast AI-guided manual weight editing in Rust: propose exact tensor edits, apply them directly, and test the result as fast as possible.",
+      "homepage": "",
+      "id": 1483053522,
       "language": "Rust",
       "license": "NOASSERTION",
-      "pushed_at": "2026-11-22T13:56:18Z",
+      "name": "Anvil",
+      "pushed_at": "2026-12-05T17:26:00Z",
+      "topics": [
+        "aegean-license",
+        "aikit",
+        "aikit-integrated",
+        "commercial-license",
+        "machine-learning",
+        "model-optimization",
+        "rust",
+        "source-available",
+        "weight-editing"
+      ]
+    },
+    {
+      "archived": true,
+      "default_branch": "master",
+      "description": "[ARCHIVED] Pure weight-level, infinitely expandable, 128K-context recursive thinking core in Rust + ROCm for fast thinking, coding, and multi-file editing.",
       "homepage": "",
+      "id": 1482618837,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Thinking-Core",
+      "pushed_at": "2026-12-11T13:07:22Z",
+      "topics": [
+        "aegean-license",
+        "aegeanworks",
+        "ai",
+        "aikit",
+        "aikit-integrated",
+        "archived",
+        "commercial-license",
+        "llm",
+        "machine-learning",
+        "rocm",
+        "rust",
+        "source-available"
+      ]
+    },
+    {
       "archived": false,
-      "default_branch": "master"
+      "default_branch": "master",
+      "description": "Lightning-fast public reasoning and coding benchmark for model edits: apply an edit and get a verified verdict in under 60 seconds, with tools externalising knowledge.",
+      "homepage": "",
+      "id": 1492416807,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Forgebench",
+      "pushed_at": "2026-12-11T17:15:59Z",
+      "topics": [
+        "aegean-license",
+        "aegeanworks",
+        "ai",
+        "aikit",
+        "aikit-integrated",
+        "automation",
+        "benchmarking",
+        "commercial-license",
+        "developer-tools",
+        "llm",
+        "machine-learning",
+        "python",
+        "software",
+        "source-available",
+        "testing"
+      ]
+    },
+    {
+      "archived": true,
+      "default_branch": "master",
+      "description": "[ARCHIVED] AI-operated, local-first production for polished, fact-grounded showcases of AegeanWorks projects and products.",
+      "homepage": "",
+      "id": 1494775817,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "name": "Reelwright",
+      "pushed_at": "2026-12-13T08:00:29Z",
+      "topics": [
+        "aegean-license",
+        "aikit",
+        "aikit-integrated",
+        "archived",
+        "commercial-license",
+        "creative-tools",
+        "source-available",
+        "video"
+      ]
+    },
+    {
+      "archived": true,
+      "default_branch": "main",
+      "description": "[ARCHIVED] An evolving Rust harness test bed for protocol-aware and blind agent experiments.",
+      "homepage": "",
+      "id": 1475050284,
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "name": "Harness-Lab",
+      "pushed_at": "2026-12-12T21:18:57Z",
+      "topics": [
+        "aegean-license",
+        "agent-evaluation",
+        "archived",
+        "benchmark",
+        "commercial-license",
+        "harness",
+        "rust",
+        "source-available"
+      ]
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Smart bank and credit card portfolio manager for tracking limits, debt balances, installments, payment schedules, and native file system storage (.cardmon).",
+      "homepage": "",
+      "id": 1458159987,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "CardMon",
+      "pushed_at": "2026-11-22T20:05:39Z",
+      "topics": [
+        "aegean-license",
+        "aikit",
+        "aikit-integrated",
+        "banking",
+        "budgeting",
+        "commercial-license",
+        "credit-card",
+        "css3",
+        "expense-tracker",
+        "finance",
+        "html5",
+        "javascript",
+        "local-first",
+        "portfolio-management",
+        "source-available",
+        "user-interface",
+        "web-app"
+      ]
+    },
+    {
+      "archived": true,
+      "default_branch": "master",
+      "description": "[ARCHIVED] Weight-tuning with AI analysts in the loop. ModelDuck is the exam, crucible is the fire. Training happens here; the coding tests come from ModelDuck. This project never grades its own homework.",
+      "homepage": "",
+      "id": 1446013652,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "name": "Crucible",
+      "pushed_at": "2026-12-05T18:25:10Z",
+      "topics": [
+        "aegean-license",
+        "aegeanworks",
+        "aikit",
+        "aikit-integrated",
+        "archived",
+        "artificial-intelligence",
+        "cli",
+        "commercial-license",
+        "fine-tuning",
+        "gguf",
+        "javascript",
+        "llm",
+        "machine-learning",
+        "model-optimization",
+        "python",
+        "quality-assurance",
+        "source-available",
+        "testing",
+        "training",
+        "weight-editing"
+      ]
     }
-  ]
+  ],
+  "source": "GitHub API /users/AegeanWorks/repos"
 }

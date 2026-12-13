@@ -5,9 +5,9 @@
 <p align="center"><sub>Independent studio · Türkiye · local-first by default</sub></p>
 
 <p align="center">
-  <a href="https://aegeanworks.github.io/AegeanWorks/"><img src="https://img.shields.io/badge/website-live-22D3EE?style=flat-square&labelColor=0B1220" alt="Website"></a>
+  <a href="https://aegeanworks.studio/"><img src="https://img.shields.io/badge/website-live-22D3EE?style=flat-square&labelColor=0B1220" alt="Website"></a>
   <a href="https://x.com/AegeanWorks"><img src="https://img.shields.io/badge/X-@AegeanWorks-000000?style=flat-square&labelColor=0B1220" alt="X (@AegeanWorks)"></a>
-  <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6F42C1?style=flat-square&labelColor=0B1220" alt="AIKit integrated"></a>
+  <img src="https://img.shields.io/badge/AIKit-integrated-6F42C1?style=flat-square&labelColor=0B1220" alt="AIKit integrated">
   <a href="COMMERCIAL.md"><img src="https://img.shields.io/badge/licensing-Aegean%201.1%20%2B%20ACL--1.0-22D3EE?style=flat-square&labelColor=0B1220" alt="Licensing"></a>
   <a href="https://github.com/AegeanWorks?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAegeanWorks&query=public_repos&label=public%20repos&color=8B5CF6&style=flat-square&labelColor=0B1220" alt="Public repositories"></a>
 </p>
@@ -29,9 +29,9 @@ AegeanWorks is an independent studio building **local-first AI systems**, **cogn
 
 ### Where to start
 
-- **Agents and governed autonomy** → [AIKit](https://github.com/AegeanWorks/AIKit), crash-resilient governance for AI coding agents.
-- **Personal science** → [N1-Engine](https://github.com/AegeanWorks/N1-Engine), rigorous N-of-1 experimentation on your own machine.
-- **Play in the browser** → the [Live catalog](https://aegeanworks.github.io/AegeanWorks/play.html): Prism-Relay, Weft, Iris, Tessera, Meridian, Palette and Orrery run in-page.
+- **Agents and governed autonomy** → AIKit (private), crash-resilient governance for AI coding agents.
+- **Personal science** → [N1-Engine](https://github.com/AegeanWorks/N1-Engine) (archived), rigorous N-of-1 experimentation on your own machine.
+- **Play in the browser** → the [Live catalog](https://aegeanworks.studio/play.html): Prism-Relay, Weft, Iris, Tessera, Meridian, Palette, Afterimage and Orrery run in-page.
 - **The whole orbit** → the [public project atlas](#public-project-atlas) below, or [all repositories](https://github.com/AegeanWorks?tab=repositories).
 
 Archived projects stay inspectable: their last verified builds remain in the Live catalog, marked as archived. See [Earlier work](#earlier-work-archived).
@@ -42,16 +42,14 @@ Archived projects stay inspectable: their last verified builds remain in the Liv
 
 Active today:
 
-### [AIKit](https://github.com/AegeanWorks/AIKit)
+### AIKit (private)
 Crash-resilient governance and delivery gates for AI coding agents: versioned task ledger, commit-level verification, secret scanning, and per-project gates. Free for personal use under AL-1.1; commercial use under ACL-1.0.
-
-### [N1-Engine](https://github.com/AegeanWorks/N1-Engine)
-A local-first, privacy-focused platform for rigorous N-of-1 self-experimentation: apply scientific statistics to your own life data, on your own machine. Free personal use under AL-1.1; commercial use under ACL-1.0.
 
 ### Earlier work (archived)
 
 These projects are archived, not under active development. Their ideas carry on in current systems.
 
+- **[N1-Engine](https://github.com/AegeanWorks/N1-Engine)** — **[ARCHIVED]** A local-first, privacy-focused platform for rigorous N-of-1 self-experimentation: apply scientific statistics to your own life data, on your own machine.
 - **[NeuroCore](https://github.com/AegeanWorks/NeuroCore)** — **[ARCHIVED]** A self-hosted, modular agent framework for persistent, tool-using autonomous systems: workflows, long-term memory, RAG, and a plugin surface. Its memory and tool-routing ideas live on in current agent work.
 - **[NeuralBeat](https://github.com/AegeanWorks/NeuralBeat)** — **[ARCHIVED]** A mathematically precise neuro-acoustic desktop app for binaural, monaural, and isochronic tones with hardware-aware safety limits.
 
@@ -59,7 +57,7 @@ These projects are archived, not under active development. Their ideas carry on 
 
 ## Public project atlas
 
-Every project repository below is public. Browse the full set on [GitHub](https://github.com/AegeanWorks?tab=repositories). The website's live atlas reads public repository titles, descriptions and topics from the GitHub API at page load; this snapshot remains the fallback for no-JavaScript readers and API failures. The portfolio toolbar filters by search, topic and archive status, keeps that view in the URL, and can reveal every topic in the catalogue from a bounded, scrollable topic shelf. Each portfolio card carries the repository's own logo, and opens a local dossier with its social preview, metadata, commit-stamped screenshots when media exists, and a README excerpt. Captures open in an in-page viewer with previous/next, captions and commit provenance, while the repository link remains one click away. Browser apps and games also appear on the [Live page](https://aegeanworks.github.io/AegeanWorks/play.html) with their version and commit; Prism-Relay, Weft, Iris, Tessera, Meridian, Palette and Orrery run in the page. Archiving a project keeps its last verified build in the Live catalog, marked as archived, so a retired repository stays playable instead of disappearing. Palette is the local-first image editor with layers, blend modes, clipping masks, layer transforms, gradients, selections, clipboard, layer-via-copy/cut, flatten, crop ratios, canvas size, histogram/auto levels, local autosave recovery, drawing tools, clone stamp, dodge/burn, adjustments, filters and scaled PNG/JPEG/WebP export; images never leave the browser. The [Editor page](https://aegeanworks.github.io/AegeanWorks/editor.html) still offers a full-window Palette session.
+Every project repository below is public unless marked [PRIVATE]; the private systems keep a public dossier while their source stays private. Browse the full set on [GitHub](https://github.com/AegeanWorks?tab=repositories). The website's live atlas reads public repository titles, descriptions and topics from the GitHub API at page load; this snapshot remains the fallback for no-JavaScript readers and API failures. The portfolio toolbar filters by search, topic and archive status, keeps that view in the URL, and can reveal every topic in the catalogue from a bounded, scrollable topic shelf. Each portfolio card carries the repository's logo when it has one, and opens a local dossier with its social preview when one exists, metadata, commit-stamped screenshots when media exists, and a README excerpt. Captures open in an in-page viewer with previous/next, captions and commit provenance, while the repository link remains one click away. Browser apps and games also appear on the [Live page](https://aegeanworks.studio/play.html) with their version and commit; Prism-Relay, Weft, Iris, Tessera, Meridian, Palette, Afterimage and Orrery run in the page. Archiving a project keeps its last verified build in the Live catalog, marked as archived, so a retired repository stays playable instead of disappearing. Palette is the local-first image editor with layers, blend modes, clipping masks, layer transforms, gradients, selections, clipboard, layer-via-copy/cut, flatten, crop ratios, canvas size, histogram/auto levels, local autosave recovery, drawing tools, clone stamp, dodge/burn, adjustments, filters and scaled PNG/JPEG/WebP export; images never leave the browser. The [Editor page](https://aegeanworks.studio/editor.html) still offers a full-window Palette session.
 
 <details>
 <summary><b>Cognitive AI &amp; Agent Infrastructure</b></summary>
@@ -70,7 +68,7 @@ Every project repository below is public. Browse the full set on [GitHub](https:
 | [ModelDuck](https://github.com/AegeanWorks/ModelDuck) | A local GGUF model server and coding-model tuner: load a model, serve an OpenAI-compatible API, tune it for code. Runs on the CPU or a Vulkan GPU; no cloud account, no telemetry. |
 | [Cairn](https://github.com/AegeanWorks/Cairn) | An agent-first systems language with its own x86-64 backend. Cairn compiles straight to a Windows PE executable: no C compiler, no assembler, no linker, no libc, no runtime library. |
 | [NeuroCore](https://github.com/AegeanWorks/NeuroCore) | [ARCHIVED] A complete, self-hosted AI agent framework. Visual flow editor · Persistent memory · RAG · Tools · Multi-platform messaging · Community marketplace. |
-| [AIKit](https://github.com/AegeanWorks/AIKit) | Crash-resilient governance and delivery gates for AI coding agents: versioned task ledger, commit-level verification, secret scanning and per-project gates. Free for personal use under AL-1.1; commercial use under ACL-1.0. |
+| [AIKit](https://aegeanworks.studio/project.html?repo=AIKit) | [PRIVATE] Crash-resilient governance and delivery gates for AI coding agents: versioned task ledger, commit-level verification, secret scanning and per-project gates. Free for personal use under AL-1.1; commercial use under ACL-1.0. |
 | [Lacon](https://github.com/AegeanWorks/Lacon) | [ARCHIVED] An AI that thinks in as few letters as possible, recursively over a long context. Everything is in this project: the alphabet, the budget, the thinker and the recursive engine. No network, no API key, no model weights. The core is standard library only; an optional adapter reads Pebble source when the sibling Pebble project is... |
 | [Lattice](https://github.com/AegeanWorks/Lattice) | [ARCHIVED] A provenance-first research knowledge graph for humans and AI agents. Ingest papers, record claims only with an exact quote and locator, link those claims to research questions, and let agents query a deterministic evidence graph instead of a pile of summaries. |
 | [Assay](https://github.com/AegeanWorks/Assay) | [ARCHIVED] Tamper-evident audit evidence for AI agents. |
@@ -89,6 +87,12 @@ Every project repository below is public. Browse the full set on [GitHub](https:
 | [Knot](https://github.com/AegeanWorks/Knot) | [ARCHIVED] Knot is a zero-dependency C++17 include-graph analyzer for programmers: it parses include directives with an explicit state machine, detects cycles, quantifies transitive header cost, traces the exact include chain that pulls a header in, reports the reverse blast radius of changing a header, diffs a tree against a recorded baseline... |
 | [Noesis](https://github.com/AegeanWorks/Noesis) | Noesis: evidence-led cognitive training app |
 | [Harness](https://github.com/AegeanWorks/Harness) | [ARCHIVED] A sandboxed agent harness that turns coding tasks into green test suites with full transcripts and budgets. |
+| [Harness-Lab](https://github.com/AegeanWorks/Harness-Lab) | [ARCHIVED] An evolving Rust harness test bed for protocol-aware and blind agent experiments. |
+| [Anvil](https://github.com/AegeanWorks/Anvil) | Fast AI-guided manual weight editing in Rust: propose exact tensor edits, apply them directly, and test the result as fast as possible. |
+| [Thinking-Core](https://github.com/AegeanWorks/Thinking-Core) | [ARCHIVED] Pure weight-level, infinitely expandable, 128K-context recursive thinking core in Rust + ROCm for fast thinking, coding, and multi-file editing. |
+| [Forgebench](https://github.com/AegeanWorks/Forgebench) | Lightning-fast public reasoning and coding benchmark for model edits: apply an edit and get a verified verdict in under 60 seconds, with tools externalising knowledge. |
+| [Reelwright](https://github.com/AegeanWorks/Reelwright) | [ARCHIVED] AI-operated, local-first production for polished, fact-grounded showcases of AegeanWorks projects and products. |
+| [Crucible](https://github.com/AegeanWorks/Crucible) | [ARCHIVED] Weight-tuning with AI analysts in the loop. ModelDuck is the exam, crucible is the fire. Training happens here; the coding tests come from ModelDuck. This project never grades its own homework. |
 
 </details>
 
@@ -122,6 +126,7 @@ Every project repository below is public. Browse the full set on [GitHub](https:
 | [Palette](https://github.com/AegeanWorks/Palette) | [ARCHIVED] A zero-dependency, Photoshop-style image editor for the browser. Layers, filters, undo/redo and local export; images never leave the device. |
 | [Afterimage](https://github.com/AegeanWorks/Afterimage) | [ARCHIVED] A visual perception gauntlet with a daily challenge: one tile in every grid is a shade, a size, or an angle off. Installable, offline-capable PWA. |
 | [NoMoreClutter](https://github.com/AegeanWorks/NoMoreClutter) | [ARCHIVED] An intelligent AI-powered desktop application that automatically organizes your files using Large Language Models (LLMs). Say goodbye to cluttered folders and let AI analyze, categorize, and rename your files with smart descriptive names! |
+| [CardMon](https://github.com/AegeanWorks/CardMon) | Smart bank and credit card portfolio manager for tracking limits, debt balances, installments, payment schedules, and native file system storage (.cardmon). |
 
 </details>
 
@@ -159,15 +164,15 @@ Every project repository below is public. Browse the full set on [GitHub](https:
 |---|---|
 | [Weft](https://github.com/AegeanWorks/Weft) | [ARCHIVED] A zero-dependency thread-routing puzzle: connect matching spools, cover every cell across 24 chambers and a daily weave. Read-only portfolio reference. |
 | [Iris](https://github.com/AegeanWorks/Iris) | [ARCHIVED] A neon color-mixing puzzle: route red, green and blue beams through rotating mirrors and dye cells, blend exact hues, and light every receiver across three episodes. |
-| [Dustline](https://github.com/AegeanWorks/Dustline) | Dustline: Survivors is a top-down horde-survival shooter in the spirit of Vampire Survivors: an endless procedural world with open combat arenas, auto-firing weapons, seven maps, nineteen mob types plus NetWatch hunters, five rotating bosses with random affixes plus three mega bosses, a dedicated eight-boss Boss Rush mode, a 10-minute OPS... |
+| [Dustline](https://aegeanworks.studio/project.html?repo=Dustline) | [PRIVATE] Dustline: Survivors is a top-down horde-survival shooter in the spirit of Vampire Survivors: an endless procedural world with open combat arenas, auto-firing weapons, seven maps, nineteen mob types plus NetWatch hunters, five rotating bosses with random affixes plus three mega bosses, a dedicated eight-boss Boss Rush mode, a 10-minute OPS... |
 | [Aldervale](https://github.com/AegeanWorks/Aldervale) | [ARCHIVED] ALDERVALE - a 2.5D medieval RPG with three renderers over one engine: a GPU WebGL2 build, a software pixel build and a dense ASCII terminal build. |
 | [MemoryReconstruction](https://github.com/AegeanWorks/MemoryReconstruction) | A top-down action roguelike about rebuilding a shattered world from lost memories. |
 | [Crypt-Crawler](https://github.com/AegeanWorks/Crypt-Crawler) | [ARCHIVED] Tactical turn-based web dungeon crawler with procedural levels, Normal/Hard difficulty, class passives, status combos, per-floor omens, a turn-cost trap search and disarm, mimic chests, a two-way merchant, seed replay, five-slot equipment, side-by-side loot comparison, filterable inventory, a persistent lore codex, branching soul... |
 | [Cyberpulse](https://github.com/AegeanWorks/Cyberpulse) | [ARCHIVED] CyberPulse is a retro-cyberpunk terminal hacking simulation game designed around empirical behavioral psychology: procedural puzzle nodes, seeded side-subnet hosts, ICE defenses, push-your-luck extraction, persistent career progression and a five-act story campaign, played in the terminal or the Web Cyberdeck. |
 | [Fold](https://github.com/AegeanWorks/Fold) | [ARCHIVED] A small 4x4 tile-merge game you run on your own machine: one Python process, a browser page, no third-party dependencies, no account and no network calls. Slide the grid, join matching tiles, and chase 2048. The server owns the rules; the browser only renders the snapshot it returns. |
 | [Prism-Relay](https://github.com/AegeanWorks/Prism-Relay) | [ARCHIVED] A neon light-routing puzzle game: rotate mirrors and splitters, split beams through prisms, fold space through portals, and charge every receiver across four episodes. |
-| [Voidfarer](https://github.com/AegeanWorks/Voidfarer) | A zero-dependency space flight and exploration simulator with an autonomous deep-space fleet, a procedural galaxy and a Windows cockpit: route reactor power, board derelicts, scoop fuel, command drones, fight and trade. Free personal play under AGL-1.1; commercial use under ACL-1.0. |
-| [Keystone](https://github.com/AegeanWorks/Keystone) | A small, game-agnostic 3D engine core in Python: OpenGL 3.3 PBR rendering, scene graph, meshes/OBJ, fixed-step loop, rebindable input, animation, particles, audio, collision, replay, atomic saves, batch planning/merging, and a HUD/profiler overlay with an embedded bitmap font. |
+| [Voidfarer](https://github.com/AegeanWorks/Voidfarer) | [ARCHIVED] Zero-dependency space flight and exploration simulator: autonomous deep-space fleet, procedural galaxy, Windows cockpit. Free personal play under AGL-1.1; commercial use under ACL-1.0. |
+| [Keystone](https://github.com/AegeanWorks/Keystone) | [ARCHIVED] Game-agnostic 3D engine core in Rust: deterministic headless rendering with an optional wgpu GPU tier, scene graph, meshes, fixed-step simulation, animation, navigation, and audio. No display required for the default engine. |
 | [Shooter](https://github.com/AegeanWorks/Shooter) | [ARCHIVED] Fast arena shooter on the Keystone engine. Engine owns render/loop/input/serialization (projects/keystone); this package owns state/rules/scene and loads via --game shooter.game:ShooterGame. |
 | [Neon-Dash](https://github.com/AegeanWorks/Neon-Dash) | [ARCHIVED] Neon Dash is a deterministic 3D obstacle-dodger on the Keystone engine: start from a title screen with your run records, pick a difficulty, dodge tall walls and lane-tracking hunter drones, jump low barriers, chain orb combos and near misses, grab shield/slow/magnet power-ups, clear three checkpoints, and defeat the Warden boss... |
 | [Vaultbreak](https://github.com/AegeanWorks/Vaultbreak) | [ARCHIVED] Multi-floor 3D relic heist game and live subsystem testbed for the Keystone Engine (projects/keystone): 5 Vault Floors, directional stealth vision cones and acoustic hearing, sweeping security cameras, hackable Security Terminal + TileMap.with_cell secret breach, bouncing EMP/Smoke orbs (resolve_sphere_aabb + ray_sphere), crouch... |
@@ -200,9 +205,9 @@ Every project repository below is public. Browse the full set on [GitHub](https:
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0B1220" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0B1220" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0B1220" alt="Streamlit">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=0B1220" alt="SQLite">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=0B1220" alt="Rust">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0B1220" alt="C++">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0B1220" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=0B1220&labelColor=0B1220" alt="JavaScript">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0B1220" alt="Git">
 </p>
@@ -217,7 +222,7 @@ Every project repository below is public. Browse the full set on [GitHub](https:
 
 ## License
 
-AegeanWorks publishes source-available and open-source projects. AL-1.1 for software, AGL-1.1 for games, ASL-1.1 for research, and the Aegean Commercial License 1.0 (ACL-1.0) for commercial use; see [COMMERCIAL.md](COMMERCIAL.md). The browser app builds under `docs/live/` keep their own license: AL-1.1 for apps and AGL-1.1 for games. The vendored Palette build under `docs/editor/` is AL-1.1 for personal use and ACL-1.0 for commercial use. Some repositories keep GNU AGPL-3.0, Apache-2.0 or MIT, and each repository's LICENSE governs. Versions published under GNU AGPL-3.0 keep that grant, including its commercial permissions. Licensing now ships inside AIKit; the canonical texts and tier table live in the [AIKit license catalog](https://github.com/AegeanWorks/AIKit/blob/main/licenses/CATALOG.md) (the original Aegean-Licensing repository is archived). A commercial certificate can be checked against the public register at [aegeanworks.github.io/AegeanWorks/verify.html](https://aegeanworks.github.io/AegeanWorks/verify.html).
+AegeanWorks publishes source-available and open-source projects. AL-1.1 for software, AGL-1.1 for games, ASL-1.1 for research, and the Aegean Commercial License 1.0 (ACL-1.0) for commercial use; see [COMMERCIAL.md](COMMERCIAL.md). The browser app builds under `docs/live/` keep their own license: AL-1.1 for apps and AGL-1.1 for games. The vendored Palette build under `docs/editor/` is AL-1.1 for personal use and ACL-1.0 for commercial use. Some repositories keep GNU AGPL-3.0, Apache-2.0 or MIT, and each repository's LICENSE governs. Versions published under GNU AGPL-3.0 keep that grant, including its commercial permissions. The canonical texts and tier table live in this repository's [COMMERCIAL.md](COMMERCIAL.md) and `LICENSES/`, mirrored in the archived [Aegean-Licensing license catalog](https://github.com/AegeanWorks/Aegean-Licensing/blob/main/licenses/CATALOG.md). A commercial certificate can be checked against the public register at [aegeanworks.github.io/AegeanWorks/verify.html](https://aegeanworks.studio/verify.html).
 
 ---
 
@@ -232,11 +237,11 @@ We publish build-in-public updates about new systems, research notes and release
 
 ## Connect
 
-- **Website** — [aegeanworks.github.io/AegeanWorks](https://aegeanworks.github.io/AegeanWorks/)
+- **Website** — [aegeanworks.github.io/AegeanWorks](https://aegeanworks.studio/)
 - **Install and offline** — the site is installable and caches its shell, project snapshot and trust pages for offline reading.
-- **Security** — [security.html](https://aegeanworks.github.io/AegeanWorks/security.html)
-- **Privacy** — [privacy.html](https://aegeanworks.github.io/AegeanWorks/privacy.html)
-- **Accessibility** — [accessibility.html](https://aegeanworks.github.io/AegeanWorks/accessibility.html)
+- **Security** — [security.html](https://aegeanworks.studio/security.html)
+- **Privacy** — [privacy.html](https://aegeanworks.studio/privacy.html)
+- **Accessibility** — [accessibility.html](https://aegeanworks.studio/accessibility.html)
 - **GitHub** — [@AegeanWorks](https://github.com/AegeanWorks)
 - **X** — [@AegeanWorks](https://x.com/AegeanWorks), [@aegean_E](https://x.com/aegean_E), [@_aegean_](https://x.com/_aegean_)
 - **Commercial licensing** — [aegean-licensing@proton.me](mailto:aegean-licensing@proton.me)
@@ -247,7 +252,7 @@ We publish build-in-public updates about new systems, research notes and release
 
 ## Cold-Start Quick Reference
 
-- **Runtime Prerequisites**: Git 2.30+, Python 3.10+ (standard library only), and Node 20+ for the browser-verifier and live-atlas parity gates.
+- **Runtime Prerequisites**: Git 2.30+, Python 3.10+ (standard library only), and Node 20+ for the Node parity gates.
 
 **Canonical Regression Shield Gate**:
 ```bash
@@ -269,7 +274,12 @@ node tests/atlas/run-tests.mjs
 node tests/project/run-tests.mjs
 ```
 
-The Python suite and the three Node parity suites run in GitHub Actions on every push and pull request (`.github/workflows/tests.yml`). The Node suites pin the browser verifier, the live GitHub atlas, the README renderer and the live catalog to the same rules as the Python code. A scheduled `media.yml` run pulls logos, social previews and repository captures, regenerates the manifests and commits them when a repository changed. A scheduled `live.yml` run copies the browser app builds, enforces their static contract, and records their versions and commits.
+**Live-Catalog Parity Gate**:
+```bash
+node tests/live/run-tests.mjs
+```
+
+The Python suite and the four Node parity suites run in GitHub Actions on every push and pull request (`.github/workflows/tests.yml`). The Node suites pin the browser verifier, the live GitHub atlas, the README renderer and the live catalog to the same rules as the Python code. A scheduled `media.yml` run pulls logos, social previews and repository captures, regenerates the manifests and commits them when a repository changed. A scheduled `live.yml` run copies the browser app builds, enforces their static contract, and records their versions and commits.
 
 ### What's Inside
 
@@ -286,6 +296,7 @@ AegeanWorks/
 ├── .gitignore               <- Git and AIKit transient-state exclusions
 ├── .gitattributes           <- Byte-stable checkouts for hashed browser builds
 ├── package.json             <- Node module marker for the browser-core parity suites
+├── catalogue_exceptions.py  <- Shared catalogue policy and exception ledger loader
 ├── assets/
 ├── docs/                    <- Static GitHub Pages site and its assets
 │   ├── .nojekyll            <- Serve files exactly as committed
@@ -342,6 +353,7 @@ AegeanWorks/
 ├── .aikit/
 │   ├── project.json         <- Project identity and test command
 │   ├── media.json           <- Reviewed brand media state and approvals
+│   ├── catalogue-exceptions.json <- Reviewed route / omit / no-artwork exceptions
 │   ├── guidelines.md        <- Project-only rules
 │   ├── decisions.md         <- ADR register
 │   ├── codebase_map.md      <- Generated AST symbol catalog
@@ -359,6 +371,7 @@ AegeanWorks/
 │   └── social/            <- Studio X manager: gates, media pipeline, browser publish
 └── tests/
     ├── test_profile.py      <- Content, metadata and link integrity tests
+    ├── test_catalogue_exceptions.py <- Exception ledger and media-skip contract
     ├── test_game_teasers.py <- Teaser pipeline contract: register, ingest, check, sync
     ├── test_social_manager.py <- Social gates: topic, evidence, media, spam, approval
     ├── test_social_browser.py <- Browser publish: package, compose-only, armed click

@@ -406,7 +406,7 @@ function render(repo) {
   if (meta) meta.setAttribute("content", repo.name + " — " + description);
   const pageUrl =
     // hygiene: allow canonical page URL metadata, not a loaded resource
-    "https://aegeanworks.github.io/AegeanWorks/project.html?repo=" +
+    "https://aegeanworks.studio/project.html?repo=" +
     encodeURIComponent(repo.name);
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = pageUrl;

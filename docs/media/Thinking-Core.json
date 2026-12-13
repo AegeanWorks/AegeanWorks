@@ -1,0 +1,25 @@
+{
+  "logo": {
+    "src": "media/Thinking-Core/logo.svg",
+    "alt": "Thinking-Core logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:453ef8d6c99413a2a3f4f45756f639ab98439ad1f29b0dce98308cba813577ec",
+    "commit": "fbfc964b4ac83a79c413826bf5f3011de17ab022",
+    "taken_at": "2026-12-11",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Thinking-Core/fbfc964b4ac83a79c413826bf5f3011de17ab022/assets/logo.svg"
+  },
+  "repo": "Thinking-Core",
+  "schema": 2,
+  "screenshots": [],
+  "preview": {
+    "src": "media/Thinking-Core/social-preview.svg",
+    "alt": "Thinking-Core social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:b87d48248b3a0784b32371d505deb47ff91201fc0e4ceca78c69a26a88c3ecbf",
+    "commit": "fbfc964b4ac83a79c413826bf5f3011de17ab022",
+    "taken_at": "2026-12-11",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Thinking-Core/fbfc964b4ac83a79c413826bf5f3011de17ab022/assets/social-preview.svg"
+  }
+}

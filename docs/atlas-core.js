@@ -18,13 +18,13 @@ export const CATEGORY_LABELS = {
 };
 /* Private repositories are absent from an unauthenticated GitHub list, but
    their dossiers are public. Keep their cards when a live sync omits them. */
-export const PRIVATE_REPOS = new Set(["AIKit"]);
+export const PRIVATE_REPOS = new Set(["AIKit", "Dustline"]);
 
 export const BOILERPLATE_TOPICS = new Set([
   "aikit", "python", "source-available",
   "aikit-integrated", "aegeanworks", "aegean-license",
 ]);
-export const IGNORED_REPOS = new Set(["aegeanworks", ".github", "idea-catcher"]);
+export const IGNORED_REPOS = new Set(["aegeanworks", ".github", "idea-catcher", "t3code"]);
 
 const NAME = /^[A-Za-z0-9._-]{1,100}$/;
 /* hygiene: allow canonical public API page, not a loaded resource */
@@ -142,7 +142,7 @@ export const REPO_LICENSES = Object.freeze({
   "fluid-universe": "ASL",
   fold: "AGL",
   "gauge": "AL",
-  keystone: "AL",
+  "keystone": "AL",
   lacon: "AL",
   lattice: "AL",
   memoryreconstruction: "AGL",
@@ -168,7 +168,7 @@ export const REPO_LICENSES = Object.freeze({
   tally: "AL",
   tempo: "AL",
   "ui-sandbox": "AL",
-  voidfarer: "AGL",
+  "voidfarer": "AGL",
   "chatduck": "AL",
   "aegeanworks": "AL",
   "brain": "AL",
@@ -193,6 +193,13 @@ export const REPO_LICENSES = Object.freeze({
   "compat-sample-ui": "AL",
   "harness": "AL",
   "traceglass": "AL",
+  "anvil": "AL",
+  "thinking-core": "AL",
+  "forgebench": "AL",
+  "reelwright": "AL",
+  "harness-lab": "AL",
+  "cardmon": "AL",
+  "crucible": "AL",
 });
 
 /* The family short code for a repository, or "" when it is not an Aegean one. */

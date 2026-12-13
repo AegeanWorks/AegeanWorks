@@ -36,6 +36,11 @@
       "width": 256,
       "height": 256
     },
+    "Anvil": {
+      "src": "media/Anvil/logo.svg",
+      "width": 512,
+      "height": 512
+    },
     "Assay": {
       "src": "media/Assay/logo.webp",
       "width": 256,
@@ -71,6 +76,11 @@
       "width": 512,
       "height": 512
     },
+    "CardMon": {
+      "src": "media/CardMon/logo.svg",
+      "width": 512,
+      "height": 512
+    },
     "ChatDuck": {
       "src": "media/ChatDuck/logo.svg",
       "width": 512,
@@ -93,6 +103,11 @@
     },
     "Compat-Sample-UI": {
       "src": "media/Compat-Sample-UI/logo.svg",
+      "width": 512,
+      "height": 512
+    },
+    "Crucible": {
+      "src": "media/Crucible/logo.svg",
       "width": 512,
       "height": 512
     },
@@ -131,6 +146,11 @@
       "width": 256,
       "height": 256
     },
+    "Forgebench": {
+      "src": "media/Forgebench/logo.svg",
+      "width": 512,
+      "height": 512
+    },
     "Foundry": {
       "src": "media/Foundry/logo.svg",
       "width": 512,
@@ -143,6 +163,11 @@
     },
     "Harness": {
       "src": "media/Harness/logo.svg",
+      "width": 512,
+      "height": 512
+    },
+    "Harness-Lab": {
+      "src": "media/Harness-Lab/logo.svg",
       "width": 512,
       "height": 512
     },
@@ -306,6 +331,11 @@
       "width": 512,
       "height": 512
     },
+    "Reelwright": {
+      "src": "media/Reelwright/logo.svg",
+      "width": 512,
+      "height": 512
+    },
     "Research-Engine": {
       "src": "media/Research-Engine/logo.webp",
       "width": 256,
@@ -340,6 +370,11 @@
       "src": "media/Tessera/logo.svg",
       "width": 1024,
       "height": 1024
+    },
+    "Thinking-Core": {
+      "src": "media/Thinking-Core/logo.svg",
+      "width": 512,
+      "height": 512
     },
     "Traceglass": {
       "src": "media/Traceglass/logo.svg",

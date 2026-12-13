@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "repo": "CardMon",
+  "logo": {
+    "src": "media/CardMon/logo.svg",
+    "alt": "CardMon logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:179016d18c98a655999a5c7f6a0f970f8ec8b4647c4a81eb4d8909641d69de1a",
+    "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/da24dff48a3f418e4784b8d984701d79e6e73ddf/assets/logo.svg"
+  },
+  "preview": {
+    "src": "media/CardMon/social-preview.svg",
+    "alt": "CardMon social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:da7074e6ef3fe84d279e859677eccf8aff4032f7dbb807669dae95871b9922f7",
+    "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/da24dff48a3f418e4784b8d984701d79e6e73ddf/assets/social-preview.svg"
+  },
+  "screenshots": []
+}

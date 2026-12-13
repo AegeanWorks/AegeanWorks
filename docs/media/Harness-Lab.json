@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "repo": "Harness-Lab",
+  "logo": {
+    "src": "media/Harness-Lab/logo.svg",
+    "alt": "Harness-Lab logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:6c219cb90d83f6e689f89bdbb8ca0ac9f00fa73f01f77f671506f5977bbf0b8b",
+    "commit": "76e3da6f7b0720e919dd1b3277745670bbb2dffb",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Harness-Lab/76e3da6f7b0720e919dd1b3277745670bbb2dffb/assets/logo.svg"
+  },
+  "preview": {
+    "src": "media/Harness-Lab/social-preview.svg",
+    "alt": "Harness-Lab social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:7903200709f42562085f36e896057d1efa4a38db3455f2557da35bfd510eaa7e",
+    "commit": "76e3da6f7b0720e919dd1b3277745670bbb2dffb",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Harness-Lab/76e3da6f7b0720e919dd1b3277745670bbb2dffb/assets/social-preview.svg"
+  },
+  "screenshots": []
+}

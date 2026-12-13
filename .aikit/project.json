@@ -26,7 +26,9 @@
   ],
   "gates": {
     "js-atlas": "node tests/atlas/run-tests.mjs",
-    "js-verify": "node tests/verify/run-tests.mjs"
+    "js-verify": "node tests/verify/run-tests.mjs",
+    "js-project": "node tests/project/run-tests.mjs",
+    "js-live": "node tests/live/run-tests.mjs"
   },
   "ui_required": true,
   "created": "2026-10-25",

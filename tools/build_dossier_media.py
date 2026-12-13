@@ -33,6 +33,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from catalogue_exceptions import (
+    CatalogueExceptionError,
+    load as load_catalogue_exceptions,
+)
+
 MEDIA = ROOT / "docs" / "media"
 METADATA = ROOT / "tests" / "metadata" / "repositories.json"
 SCHEMA = 2
@@ -40,7 +47,7 @@ MAX_BYTES = 8 * 1024 * 1024
 NAME = re.compile(r"^[A-Za-z0-9._-]{1,100}$")
 COMMIT = re.compile(r"^[0-9a-f]{7,40}$")
 DIGEST = re.compile(r"^sha256:[0-9a-f]{64}$")
-USER_AGENT = "AegeanWorks-media/1.0 (+https://aegeanworks.github.io/AegeanWorks/)"
+USER_AGENT = "AegeanWorks-media/1.0 (+https://aegeanworks.studio/)"
 LOGO_CANDIDATES = ("assets/logo.jpg", "assets/logo.png", "assets/logo.webp", "assets/logo.svg")
 PREVIEW_CANDIDATES = (
     "assets/social-preview.png",
@@ -355,6 +362,15 @@ def load_repos() -> list[dict]:
     return sorted(repos, key=lambda repo: repo["name"].lower())
 
 
+def exception_sets() -> tuple[set[str], set[str]]:
+    """Repositories exempt from media (no_artwork) or outside this site."""
+    try:
+        data = load_catalogue_exceptions()
+    except CatalogueExceptionError as error:
+        raise MediaError(f"catalogue exceptions are invalid: {error}") from error
+    return set(data["no_artwork"]), set(data["external_site"]) | set(data["omit"])
+
+
 def previous_local_logo(folder: str, manifest: dict | None = None) -> Path | None:
     """The approved logo art already committed for this repository, if any."""
     if manifest and (manifest.get("logo") or {}).get("generated"):
@@ -456,10 +472,13 @@ def write_atomic(path: Path, payload: bytes) -> None:
             os.unlink(temp)
 
 
-def write_logo_index() -> None:
+def write_logo_index(skip: set[str] | None = None) -> None:
     """One small file the portfolio reads to put real logos on the cards."""
+    skip = skip or set()
     logos = {}
     for repo in load_repos():
+        if repo["name"] in skip:
+            continue
         manifest = read_manifest(repo["name"])
         logo = manifest.get("logo")
         if not isinstance(logo, dict) or not logo.get("src"):
@@ -707,6 +726,7 @@ def add_screenshots(repo: dict, commit: str) -> list[str]:
 
 
 def command_fetch(args: argparse.Namespace) -> int:
+    no_artwork, excluded = exception_sets()
     repos = load_repos()
     if args.repo:
         wanted = {value.lower() for value in args.repo}
@@ -714,6 +734,21 @@ def command_fetch(args: argparse.Namespace) -> int:
         if not repos:
             print("No matching repository.", file=sys.stderr)
             return 2
+    skipped = [
+        repo["name"]
+        for repo in repos
+        if repo["name"] in no_artwork or repo["name"] in excluded
+    ]
+    repos = [
+        repo
+        for repo in repos
+        if repo["name"] not in no_artwork and repo["name"] not in excluded
+    ]
+    for name in skipped:
+        print(f"skip {name}: catalogue exception")
+    if not repos:
+        print("Nothing to fetch: every requested repository is under a catalogue exception.")
+        return 0
     failures = 0
     for repo in repos:
         try:
@@ -734,7 +769,7 @@ def command_fetch(args: argparse.Namespace) -> int:
             print(note)
         print(f"ok   {repo['name']}")
     if not failures:
-        write_logo_index()
+        write_logo_index(no_artwork | excluded)
     print(f"{len(repos) - failures}/{len(repos)} repositories have media")
     return 0 if failures == 0 else 1
 
@@ -761,8 +796,11 @@ def command_analyze(args: argparse.Namespace) -> int:
 
 def command_check(args: argparse.Namespace) -> int:
     problems: list[str] = []
+    no_artwork, excluded = exception_sets()
     for repo in load_repos():
         name = repo["name"]
+        if name in no_artwork or name in excluded:
+            continue
         path = manifest_path(name)
         if not path.exists():
             problems.append(f"{name}: missing media/{name}.json")
@@ -855,6 +893,8 @@ def command_check(args: argparse.Namespace) -> int:
             problems.append("media/logos.json schema is not 1")
         for repo in load_repos():
             name = repo["name"]
+            if name in no_artwork or name in excluded:
+                continue
             entry = logos.get(name)
             if not isinstance(entry, dict) or not entry.get("src"):
                 problems.append(f"{name}: logos.json entry is missing")

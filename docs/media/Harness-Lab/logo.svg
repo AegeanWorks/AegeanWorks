@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Harness-Lab logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080f"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="190" fill="url(#halo)"/>
+  <polygon points="256,84 405,170 405,342 256,428 107,342 107,170" fill="none" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="256,124 370,190 370,322 256,388 142,322 142,190" fill="none" stroke="#a78bfa" stroke-opacity="0.4" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <path d="M198 182v148M314 182v148M198 256h116" fill="none" stroke="url(#wire)" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="198" cy="182" r="12" fill="#67e8f9"/>
+  <circle cx="314" cy="182" r="12" fill="#a78bfa"/>
+  <circle cx="198" cy="330" r="12" fill="#a78bfa"/>
+  <circle cx="314" cy="330" r="12" fill="#67e8f9"/>
+  <circle cx="256" cy="256" r="9" fill="#e2e8f0"/>
+</svg>

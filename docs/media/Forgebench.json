@@ -1,0 +1,25 @@
+{
+  "logo": {
+    "src": "media/Forgebench/logo.svg",
+    "alt": "Forgebench logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:488faebce6060acf1743eae42ff81f25ef4fde17d228198cd19bc530fd79c5f9",
+    "commit": "7e1c07ef150691e44f815515ef81eded31e0cd3f",
+    "taken_at": "2026-12-11",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Forgebench/7e1c07ef150691e44f815515ef81eded31e0cd3f/assets/logo.svg"
+  },
+  "repo": "Forgebench",
+  "schema": 2,
+  "screenshots": [],
+  "preview": {
+    "src": "media/Forgebench/social-preview.svg",
+    "alt": "Forgebench social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:a005e734d8b22a4c340a90feb1cf49afb20e9300f6484c041151d0d8b8e5bf5b",
+    "commit": "7e1c07ef150691e44f815515ef81eded31e0cd3f",
+    "taken_at": "2026-12-11",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Forgebench/7e1c07ef150691e44f815515ef81eded31e0cd3f/assets/social-preview.svg"
+  }
+}

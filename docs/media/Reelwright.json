@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "repo": "Reelwright",
+  "logo": {
+    "src": "media/Reelwright/logo.svg",
+    "alt": "Reelwright logo",
+    "width": 512,
+    "height": 512,
+    "digest": "sha256:3d06c7fa90fd05b8df797df263dbcfc0b550456afa840ae6072cbc703c7d7a45",
+    "commit": "a839ab5eddee890e06ff5b81f911a5759e1cebe1",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Reelwright/a839ab5eddee890e06ff5b81f911a5759e1cebe1/assets/logo.svg"
+  },
+  "preview": {
+    "src": "media/Reelwright/social-preview.svg",
+    "alt": "Reelwright social preview",
+    "width": 1280,
+    "height": 640,
+    "digest": "sha256:08c12cf8493337b7b44e3c55fc301843bd3cbd92878a0cb31dc626083d980aa1",
+    "commit": "a839ab5eddee890e06ff5b81f911a5759e1cebe1",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Reelwright/a839ab5eddee890e06ff5b81f911a5759e1cebe1/assets/social-preview.svg"
+  },
+  "screenshots": []
+}

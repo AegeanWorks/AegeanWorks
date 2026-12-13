@@ -1,26 +1,69 @@
 # Codebase Map & Symbol Catalog 🗺️
 
-> **AUTO-GENERATED & VERIFIED BY `scripts/update_knowledge_base.py`**
-> This document catalogues Python modules, classes, and exported functions. See Map Coverage for any stack it does not index.
+> **AUTO-GENERATED & VERIFIED BY `aikit update-kb`**
+> This document catalogues source modules, types, and exported functions. See Map Coverage for any stack it does not index.
 
 ---
 
 ## 📊 Codebase Metrics
-- **Total Python Modules**: `32`
-- **Total Classes**: `46`
-- **Total Top-Level Functions**: `182`
-- **Total Class Methods**: `266`
-- **Total Source Lines**: `7858`
+- **Total Python Modules**: `34`
+- **Total Classes**: `49`
+- **Total Top-Level Functions**: `189`
+- **Total Class Methods**: `281`
+- **Total Source Lines**: `8248`
 
 ## 🧭 Map Coverage
-- **Indexed**: python (`32` module(s))
+- **Indexed**: python (`34` module(s))
 - **Not indexed by this map**: javascript (`185` file(s))
 
-> Only Python symbols are catalogued. A language above is reported as not indexed, never as verified by this map.
+> Only the languages listed under Indexed are catalogued. A language above is reported as not indexed, never as verified by this map.
 
 ---
 
 ## 📦 Modules & Exported Symbols
+
+### [`catalogue_exceptions.py`](catalogue_exceptions.py)
+> *Catalogue policy and exception ledger for the AegeanWorks dossier.*
+
+**Size**: `151` lines
+
+**Classes:**
+- `class CatalogueExceptionError` - *The catalogue exception ledger is missing, malformed or expired.*
+
+**Functions:**
+- `def _parse_date(value, field, repo)`
+- `def load(path, today)` - *Load and validate the ledger. Raises on any unsafe state.*
+- `def excluded_repos(data)` - *Repositories that must not appear in this site's catalogue.*
+- `def no_artwork_repos(data)` - *Repositories catalogued without the authentic-artwork requirement.*
+
+---
+
+### [`tests/test_catalogue_exceptions.py`](tests/test_catalogue_exceptions.py)
+> *Regression tests for the catalogue exception ledger and its consumers.*
+
+**Size**: `135` lines
+
+**Classes:**
+- `class CatalogueExceptionLedgerTests`
+  - Method `.load(payload, **kwargs)`
+  - Method `.test_valid_ledger_splits_kinds()`
+  - Method `.test_expired_exception_fails_closed()`
+  - Method `.test_missing_approver_fails_closed()`
+  - Method `.test_external_site_needs_a_site()`
+  - Method `.test_unknown_kind_fails_closed()`
+  - Method `.test_duplicate_repo_fails_closed()`
+  - Method `.test_bad_evidence_fails_closed()`
+  - Method `.test_unknown_field_fails_closed()`
+  - Method `.test_expiry_precedes_approval_fails_closed()`
+- `class MediaToolExceptionTests`
+  - Method `.module()`
+  - Method `.test_check_skips_no_artwork_and_still_fails_unexempt()`
+
+**Functions:**
+- `def record(repo, kind, **overrides)`
+- `def ledger(exceptions, omitted)`
+
+---
 
 ### [`tests/test_game_teasers.py`](tests/test_game_teasers.py)
 > *Contract tests for tools/build_game_teasers.py.*
@@ -69,11 +112,14 @@
 ### [`tests/test_profile.py`](tests/test_profile.py)
 > *Regression tests for the AegeanWorks profile, site and licensing integrity.*
 
-**Size**: `2220` lines
+**Size**: `2284` lines
 
 **Classes:**
 - `class ProfileIntegrityTests` - *Guard the profile structure, links, voice and configuration.*
   - Method `.test_readme_exists_and_non_empty()`
+  - Method `.test_catalogue_exceptions_are_valid_and_current()`
+  - Method `.test_external_site_and_omit_repos_stay_out_of_this_catalogue()`
+  - Method `.test_no_artwork_exception_does_not_require_media()`
   - Method `.test_readme_sections_present()`
   - Method `.test_readme_categories_are_title_cased()`
   - Method `.test_readme_speaks_as_the_company()`
@@ -388,7 +434,7 @@
 ### [`tools/build_dossier_media.py`](tools/build_dossier_media.py)
 > *Build and verify the dossier media (logo, social preview, screenshots).*
 
-**Size**: `973` lines
+**Size**: `1013` lines
 
 **Classes:**
 - `class MediaError`
@@ -408,6 +454,7 @@
 - `def resolve_commit(name, branch)`
 - `def raw_url(name, ref, path)`
 - `def load_repos()`
+- `def exception_sets()` - *Repositories exempt from media (no_artwork) or outside this site.*
 - `def previous_local_logo(folder, manifest)` - *The approved logo art already committed for this repository, if any.*
 - `def exact_path(relative)` - *True when every segment matches on-disk case, which Windows would hide.*
 - `def manifest_path(name)` - *Existing manifests keep their original file name, which may differ in case.*
@@ -416,7 +463,7 @@
 - `def clean_text(value, name, date)` - *Strip local filesystem paths from captions; manifests are public.*
 - `def sanitize_manifest(manifest, name)`
 - `def write_atomic(path, payload)`
-- `def write_logo_index()` - *One small file the portfolio reads to put real logos on the cards.*
+- `def write_logo_index(skip)` - *One small file the portfolio reads to put real logos on the cards.*
 - `def write_manifest(name, manifest)`
 - `def asset_entry(folder, name, kind, payload, fmt, width, height, commit, source, generated)`
 - `def fetch_asset(name, ref, candidates)`
