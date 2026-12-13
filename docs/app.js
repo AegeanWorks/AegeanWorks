@@ -2,7 +2,7 @@
   "use strict";
 
   var root = document.documentElement;
-  root.dataset.appVersion = "46";
+  root.dataset.appVersion = "47";
 
   var header = document.querySelector(".site-header");
   var navToggle = document.querySelector(".nav-toggle");
@@ -561,8 +561,9 @@
   window.addEventListener("hashchange", revealHashSection);
   revealHashSection();
 
-  // Anchor navigation must land on the section even when a smooth scroll would
-  // be interrupted by a filter change or a background tab.
+  // Anchor navigation animates to the section. Close the menu and reveal the
+  // section first so the scroll targets the final layout; reduced-motion users
+  // get an instant jump.
   document.querySelectorAll('.site-nav a[href^="#"]').forEach(function (link) {
     link.addEventListener("click", function (event) {
       var id = (link.getAttribute("href") || "").slice(1);
@@ -574,13 +575,9 @@
       } catch (error) {
         window.location.hash = id;
       }
-      var root = document.documentElement;
-      var previous = root.style.scrollBehavior;
-      root.style.scrollBehavior = "auto";
-      target.scrollIntoView({ block: "start" });
-      root.style.scrollBehavior = previous;
-      revealHashSection();
       setNav(false);
+      revealHashSection();
+      target.scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" });
     });
   });
 

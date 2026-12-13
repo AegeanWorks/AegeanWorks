@@ -1,4 +1,4 @@
-const VERSION = "aegeanworks-shell-v46";
+const VERSION = "aegeanworks-shell-v47";
 const SHELL_CACHE = VERSION;
 const API_CACHE = "aegeanworks-api-v1";
 const PRECACHE = [

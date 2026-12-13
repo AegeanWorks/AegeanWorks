@@ -10,11 +10,11 @@
 - **Total Classes**: `49`
 - **Total Top-Level Functions**: `189`
 - **Total Class Methods**: `281`
-- **Total Source Lines**: `8248`
+- **Total Source Lines**: `8250`
 
 ## 🧭 Map Coverage
 - **Indexed**: python (`34` module(s))
-- **Not indexed by this map**: javascript (`185` file(s))
+- **Not indexed by this map**: javascript (`196` file(s))
 
 > Only the languages listed under Indexed are catalogued. A language above is reported as not indexed, never as verified by this map.
 
@@ -112,7 +112,7 @@
 ### [`tests/test_profile.py`](tests/test_profile.py)
 > *Regression tests for the AegeanWorks profile, site and licensing integrity.*
 
-**Size**: `2284` lines
+**Size**: `2286` lines
 
 **Classes:**
 - `class ProfileIntegrityTests` - *Guard the profile structure, links, voice and configuration.*

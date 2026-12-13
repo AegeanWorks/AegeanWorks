@@ -1342,6 +1342,8 @@ class ProfileIntegrityTests(unittest.TestCase):
         app = (ROOT / "docs/app.js").read_text(encoding="utf-8")
         self.assertIn('site-nav a[href^="#"]', app)
         self.assertIn("scrollIntoView", app)
+        self.assertIn('behavior: reduceMotion ? "auto" : "smooth"', app)
+        self.assertNotIn("root.style.scrollBehavior", app)
 
     def test_project_status_defaults_to_active(self):
         html = read_site()
