@@ -10,7 +10,7 @@
 - **Total Classes**: `49`
 - **Total Top-Level Functions**: `189`
 - **Total Class Methods**: `281`
-- **Total Source Lines**: `8250`
+- **Total Source Lines**: `8261`
 
 ## 🧭 Map Coverage
 - **Indexed**: python (`34` module(s))
@@ -112,7 +112,7 @@
 ### [`tests/test_profile.py`](tests/test_profile.py)
 > *Regression tests for the AegeanWorks profile, site and licensing integrity.*
 
-**Size**: `2286` lines
+**Size**: `2297` lines
 
 **Classes:**
 - `class ProfileIntegrityTests` - *Guard the profile structure, links, voice and configuration.*

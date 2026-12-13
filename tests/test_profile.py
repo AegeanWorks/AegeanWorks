@@ -1664,7 +1664,7 @@ class ProfileIntegrityTests(unittest.TestCase):
             html,
         )
         self.assertNotIn("Thirty-three repositories, all public.", html)
-        self.assertIn("Every project repository below is public unless marked [PRIVATE]", read_readme())
+        self.assertIn("Every project repository below is public unless marked Private", read_readme())
 
     def test_site_license_tiers_link_to_canonical_texts(self):
         html = read_site()
@@ -2067,8 +2067,11 @@ class ProfileIntegrityTests(unittest.TestCase):
                 block = next((item for item in blocks if marker in item), None)
                 self.assertIsNotNone(block)
                 self.assertIn(f'<h3>{repo["name"]}</h3>', block)
+                display_description = re.sub(
+                    r"^\[ARCHIVED\]\s*", "", repo["description"]
+                ).strip()
                 self.assertIn(
-                    f'<p>{html_escape(repo["description"], quote=False)}</p>', block
+                    f'<p>{html_escape(display_description, quote=False)}</p>', block
                 )
                 self.assertIn('data-topics="' + ",".join(repo["topics"]) + '"', block)
                 archived = "true" if repo.get("archived") else "false"
@@ -2082,19 +2085,27 @@ class ProfileIntegrityTests(unittest.TestCase):
                 )
 
     def test_readme_atlas_matches_github_metadata(self):
-        rows = dict(
-            re.findall(
-                r"\| \[([^\]]+)\]\([^)]+\) \| ([^|]+) \|",
+        rows = {
+            name: (status, description)
+            for name, status, description in re.findall(
+                r"\| \[([^\]]+)\]\([^)]+\) \| ([^|]+) \| ([^|]+) \|",
                 read_readme(),
             )
-        )
+        }
         self.assertEqual(set(rows), PUBLIC_REPOS)
         for repo in read_metadata()["repositories"]:
             with self.subTest(repo=repo["name"]):
-                text = rows[repo["name"]].strip()
-                if text.startswith("[PRIVATE] "):
-                    text = text[len("[PRIVATE] "):]
-                self.assertEqual(text, repo["description"].strip())
+                status, text = rows[repo["name"]]
+                expected_status = (
+                    "Private"
+                    if repo["name"] in PRIVATE_REPOS
+                    else "Archived" if repo.get("archived") else "Active"
+                )
+                self.assertEqual(status.strip(), expected_status)
+                expected_description = re.sub(
+                    r"^\[ARCHIVED\]\s*", "", repo["description"].strip()
+                ).strip()
+                self.assertEqual(text.strip(), expected_description)
 
     def test_verify_page_is_linked_and_complete(self):
         index = read_site()
