@@ -68,9 +68,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:a10704e987ed16f1c1716dc697b09293670d03e47bf4d2ff1238648d3bedc087",
-    "commit": "4d1bd64746db25c5e67ec84118062e1145a0d1c5",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroOptic/4d1bd64746db25c5e67ec84118062e1145a0d1c5/assets/logo.jpg"
+    "commit": "779fe733b3d1c400ac4ca6b64161246f7c72aa72",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroOptic/779fe733b3d1c400ac4ca6b64161246f7c72aa72/assets/logo.jpg"
   },
   "preview": {
     "src": "media/NeuroOptic/social-preview.webp",
@@ -78,8 +78,8 @@
     "width": 1200,
     "height": 480,
     "digest": "sha256:ebe86c54d1ac53bdfa59e39bf99bf9e7e3fc15e060e4c37c23be6c9a5411127d",
-    "commit": "4d1bd64746db25c5e67ec84118062e1145a0d1c5",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroOptic/4d1bd64746db25c5e67ec84118062e1145a0d1c5/assets/social-preview.jpg"
+    "commit": "779fe733b3d1c400ac4ca6b64161246f7c72aa72",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroOptic/779fe733b3d1c400ac4ca6b64161246f7c72aa72/assets/social-preview.jpg"
   }
 }

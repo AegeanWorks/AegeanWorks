@@ -7,19 +7,19 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:8a179f8a16ed7f9a65d17f8df03248cc800184661b809189a8c209dc35eeba2e",
-    "commit": "1c129d20c0c1bf5a905efb6b21c29301fd264306",
-    "taken_at": "2026-11-08",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Weft/1c129d20c0c1bf5a905efb6b21c29301fd264306/assets/logo.svg"
+    "commit": "ab0dc36a25b3fa19366523cccbec81b283b37950",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Weft/ab0dc36a25b3fa19366523cccbec81b283b37950/assets/logo.svg"
   },
   "preview": {
     "src": "media/Weft/social-preview.svg",
     "alt": "Weft social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:0f223cba2de19d44a91325f6b125da57c571a639c015c7dd775a36145743c250",
-    "commit": "1c129d20c0c1bf5a905efb6b21c29301fd264306",
-    "taken_at": "2026-11-08",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Weft/1c129d20c0c1bf5a905efb6b21c29301fd264306/assets/social-preview.svg"
+    "digest": "sha256:b2b28866d0714e0f459be5666ed35ff1c4e0f8810c2a81dc18fc902aa1fd34d6",
+    "commit": "ab0dc36a25b3fa19366523cccbec81b283b37950",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Weft/ab0dc36a25b3fa19366523cccbec81b283b37950/assets/social-preview.svg"
   },
   "screenshots": [
     {

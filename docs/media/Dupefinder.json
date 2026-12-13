@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:20c2c8171784ae9bbb093169f4cee5ff0b88e8d73fd013129c916035493976d8",
-    "commit": "77b659de0ac8b3d5b3cebbe01e1e402dee3b642f",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Dupefinder/77b659de0ac8b3d5b3cebbe01e1e402dee3b642f/assets/logo.svg"
+    "commit": "b74b7ff9834bcb1dc32def476d13e35e22c4d378",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Dupefinder/b74b7ff9834bcb1dc32def476d13e35e22c4d378/assets/logo.svg"
   },
   "preview": {
     "src": "media/Dupefinder/social-preview.svg",
@@ -17,9 +17,9 @@
     "width": 1280,
     "height": 640,
     "digest": "sha256:bd48a7bd58f925225f9570db9deb8a7e19c3c69bae34c8c681176317b0bf06a4",
-    "commit": "77b659de0ac8b3d5b3cebbe01e1e402dee3b642f",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Dupefinder/77b659de0ac8b3d5b3cebbe01e1e402dee3b642f/assets/social-preview.svg"
+    "commit": "b74b7ff9834bcb1dc32def476d13e35e22c4d378",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Dupefinder/b74b7ff9834bcb1dc32def476d13e35e22c4d378/assets/social-preview.svg"
   },
   "screenshots": []
 }

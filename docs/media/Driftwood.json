@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:fa8a198f98ecda0db3453853f904fff81059333dbdf9fd844ca83e1c54a826dc",
-    "commit": "f90a613af624176bf350cd5a82710d040963b649",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Driftwood/f90a613af624176bf350cd5a82710d040963b649/assets/logo.svg"
+    "commit": "bb07b91265524203d4bf7da237dd70610a18d183",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Driftwood/bb07b91265524203d4bf7da237dd70610a18d183/assets/logo.svg"
   },
   "preview": {
     "src": "media/Driftwood/social-preview.svg",
@@ -17,9 +17,9 @@
     "width": 1280,
     "height": 640,
     "digest": "sha256:4ac136e586437259deb03d9feded9bea534aa92a7001c82bd59b3a090e873c2d",
-    "commit": "f90a613af624176bf350cd5a82710d040963b649",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Driftwood/f90a613af624176bf350cd5a82710d040963b649/assets/social-preview.svg"
+    "commit": "bb07b91265524203d4bf7da237dd70610a18d183",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Driftwood/bb07b91265524203d4bf7da237dd70610a18d183/assets/social-preview.svg"
   },
   "screenshots": []
 }

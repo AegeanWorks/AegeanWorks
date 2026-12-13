@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:6c2fa5ff094e1a894267f22dffa19243e08b77d59bdf2af97fb58f9ceb7be1fd",
-    "commit": "61ec289da9a953400dd8c1dceb999451dcf186ed",
-    "taken_at": "2026-11-19",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Atlas/61ec289da9a953400dd8c1dceb999451dcf186ed/assets/logo.svg"
+    "commit": "ee92fc7d217cb43052822eaf35dc9ca599bb9355",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Atlas/ee92fc7d217cb43052822eaf35dc9ca599bb9355/assets/logo.svg"
   },
   "preview": {
     "src": "media/Atlas/social-preview.webp",
@@ -17,9 +17,9 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:c1cfef1396ffaf89ecb2349f9b09ef1e8a13b3d93cc4a5c5afb4dc3c8d4a8d91",
-    "commit": "61ec289da9a953400dd8c1dceb999451dcf186ed",
-    "taken_at": "2026-11-19",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Atlas/61ec289da9a953400dd8c1dceb999451dcf186ed/assets/social-preview.png"
+    "commit": "ee92fc7d217cb43052822eaf35dc9ca599bb9355",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Atlas/ee92fc7d217cb43052822eaf35dc9ca599bb9355/assets/social-preview.png"
   },
   "screenshots": [
     {

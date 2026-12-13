@@ -7,19 +7,19 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:63a4c0139afa007f79dcc7e056c951104277fb26dadd1767c2d89c49ecfd9faf",
-    "commit": "acd86866f678371987179400dbf1bdc16c00ba32",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Kiln/acd86866f678371987179400dbf1bdc16c00ba32/assets/logo.svg"
+    "commit": "778c38eaa72fe667cfef953d7d5c9a7fd22dfc0b",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Kiln/778c38eaa72fe667cfef953d7d5c9a7fd22dfc0b/assets/logo.svg"
   },
   "preview": {
     "src": "media/Kiln/social-preview.svg",
     "alt": "Kiln social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:dc7abdb0d572a73d217d89c342f6d508589b7c02b5349b86c1079a4fada46053",
-    "commit": "acd86866f678371987179400dbf1bdc16c00ba32",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Kiln/acd86866f678371987179400dbf1bdc16c00ba32/assets/social-preview.svg"
+    "digest": "sha256:393e88a8c333142f444ee2379094ffa6af69f79e3a82e95d4d201ef9c5e73c08",
+    "commit": "778c38eaa72fe667cfef953d7d5c9a7fd22dfc0b",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Kiln/778c38eaa72fe667cfef953d7d5c9a7fd22dfc0b/assets/social-preview.svg"
   },
   "screenshots": []
 }

@@ -68,9 +68,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:f763b67dd799e08aaf92fa447b871acf68ee41a3abb5f6c6cb686bf8648323b6",
-    "commit": "ef1c892780693b3fd3f6fa3296342445646b90b1",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuralBeat/ef1c892780693b3fd3f6fa3296342445646b90b1/assets/logo.jpg"
+    "commit": "707e0a6411a02d158b02d2c004e6e1afdd2507ed",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuralBeat/707e0a6411a02d158b02d2c004e6e1afdd2507ed/assets/logo.jpg"
   },
   "preview": {
     "src": "media/NeuralBeat/social-preview.webp",
@@ -78,8 +78,8 @@
     "width": 1024,
     "height": 609,
     "digest": "sha256:e408e52d3beee6522d1d2bfa24bddeaac9bef504ff512ad9dc77ed9c032b583a",
-    "commit": "ef1c892780693b3fd3f6fa3296342445646b90b1",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuralBeat/ef1c892780693b3fd3f6fa3296342445646b90b1/assets/social-preview.png"
+    "commit": "707e0a6411a02d158b02d2c004e6e1afdd2507ed",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuralBeat/707e0a6411a02d158b02d2c004e6e1afdd2507ed/assets/social-preview.png"
   }
 }

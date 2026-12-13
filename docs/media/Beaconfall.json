@@ -7,19 +7,19 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:93bc3d824bb2ad0fbaa2810b8474c17f20c6fdad8b262554969e7569cf2b49a9",
-    "commit": "a23269320827aed1d5325ba3743088272cb7cb24",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Beaconfall/a23269320827aed1d5325ba3743088272cb7cb24/assets/logo.svg"
+    "commit": "e6dd5400609c1994080292928060bc8fcb2f22ff",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Beaconfall/e6dd5400609c1994080292928060bc8fcb2f22ff/assets/logo.svg"
   },
   "preview": {
     "src": "media/Beaconfall/social-preview.svg",
     "alt": "Beaconfall social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:8808b9fa111a1d2b7ce8b8f4880e4999f2b16619c3e3f4058d35d30144965bd5",
-    "commit": "a23269320827aed1d5325ba3743088272cb7cb24",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Beaconfall/a23269320827aed1d5325ba3743088272cb7cb24/assets/social-preview.svg"
+    "digest": "sha256:cfa95d435f83f5d6b2510c5643454539ebf962e67cb07df89d3f30ab5381ce1d",
+    "commit": "e6dd5400609c1994080292928060bc8fcb2f22ff",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Beaconfall/e6dd5400609c1994080292928060bc8fcb2f22ff/assets/social-preview.svg"
   },
   "screenshots": []
 }

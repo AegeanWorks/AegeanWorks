@@ -8,9 +8,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:d10b5c407548f5fa1ec7204b91fa7ecd96e8f89b41d7d2da37937d4d2d2d355f",
-    "commit": "ad3b661d70284abfca1a9202b1cc1b4c49607999",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Lacon/ad3b661d70284abfca1a9202b1cc1b4c49607999/assets/logo.jpg"
+    "commit": "da6140d21485299946a5e191bafb91c4152c7a9a",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Lacon/da6140d21485299946a5e191bafb91c4152c7a9a/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Lacon/social-preview.webp",
@@ -18,8 +18,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:cb1d91d97f6d33cb1e0d3c0a3761f84392eed748d45e934685320139693557c0",
-    "commit": "ad3b661d70284abfca1a9202b1cc1b4c49607999",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Lacon/ad3b661d70284abfca1a9202b1cc1b4c49607999/assets/social-preview.png"
+    "commit": "da6140d21485299946a5e191bafb91c4152c7a9a",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Lacon/da6140d21485299946a5e191bafb91c4152c7a9a/assets/social-preview.png"
   }
 }

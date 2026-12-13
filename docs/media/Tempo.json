@@ -55,9 +55,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:cf2381ecc8573f15b3d8336d444b14517418ed123572f2a5d3427d92890fdb46",
-    "commit": "23d912f087e3b7fadd5636572a3a5595c0edc05f",
-    "taken_at": "2026-11-08",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Tempo/23d912f087e3b7fadd5636572a3a5595c0edc05f/assets/logo.jpg"
+    "commit": "d96bf2caa40667728840313c708a83146749d1bc",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Tempo/d96bf2caa40667728840313c708a83146749d1bc/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Tempo/social-preview.webp",
@@ -65,8 +65,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:32cd8ab28b29043508563be89e9ebf5a6dea8e224851e321b29a7cd2ef197bc3",
-    "commit": "23d912f087e3b7fadd5636572a3a5595c0edc05f",
-    "taken_at": "2026-11-08",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Tempo/23d912f087e3b7fadd5636572a3a5595c0edc05f/assets/social-preview.png"
+    "commit": "d96bf2caa40667728840313c708a83146749d1bc",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Tempo/d96bf2caa40667728840313c708a83146749d1bc/assets/social-preview.png"
   }
 }

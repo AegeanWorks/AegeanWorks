@@ -7,19 +7,19 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:83d073a5df85886b1121333d1ced2dc5bdd389eb19093372b4e9ef10abba7bf8",
-    "commit": "fcc086e4e90123146ae2b324a0e15ef74c1376b7",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Foundry/fcc086e4e90123146ae2b324a0e15ef74c1376b7/assets/logo.svg"
+    "commit": "c829b834ab2678a4a8c89084ee925d5c7fa34aad",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Foundry/c829b834ab2678a4a8c89084ee925d5c7fa34aad/assets/logo.svg"
   },
   "preview": {
     "src": "media/Foundry/social-preview.svg",
     "alt": "Foundry social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:9de01377c17d9e2767491c41f4b909840adbf74a79b4fe982f1c18d33b5efbf6",
-    "commit": "fcc086e4e90123146ae2b324a0e15ef74c1376b7",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Foundry/fcc086e4e90123146ae2b324a0e15ef74c1376b7/assets/social-preview.svg"
+    "digest": "sha256:23c828ea653172d822d749096712318d8b8c0bf5d62d59c784bb8941186e3dfe",
+    "commit": "c829b834ab2678a4a8c89084ee925d5c7fa34aad",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Foundry/c829b834ab2678a4a8c89084ee925d5c7fa34aad/assets/social-preview.svg"
   },
   "screenshots": []
 }

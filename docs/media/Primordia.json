@@ -152,9 +152,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:915a67cac9280e14503cca5bffa84222c62ac0fd9605cea91df957c74f1326d3",
-    "commit": "269c94f3ad8ba658f5435ad4ea97ff57f89a2c77",
-    "taken_at": "2026-11-14",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Primordia/269c94f3ad8ba658f5435ad4ea97ff57f89a2c77/assets/logo.jpg"
+    "commit": "e8ea451ce2a591fc7f74ca265064b05985f0ffbb",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Primordia/e8ea451ce2a591fc7f74ca265064b05985f0ffbb/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Primordia/social-preview.webp",
@@ -162,8 +162,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:369020eccc190f11f773e72c9710cac3269fb094db503382e1c5ee22a433974c",
-    "commit": "269c94f3ad8ba658f5435ad4ea97ff57f89a2c77",
-    "taken_at": "2026-11-08",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Primordia/269c94f3ad8ba658f5435ad4ea97ff57f89a2c77/assets/social-preview.png"
+    "commit": "e8ea451ce2a591fc7f74ca265064b05985f0ffbb",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Primordia/e8ea451ce2a591fc7f74ca265064b05985f0ffbb/assets/social-preview.png"
   }
 }

@@ -8,18 +8,18 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:f28b4a9c75c139a7357adfa842bd0d187a27e02257f838b8d79e82e64492bd1e",
-    "commit": "874a83628efad49862d2246702112a3eb757c304",
-    "taken_at": "2026-11-21",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Neon-Dash/874a83628efad49862d2246702112a3eb757c304/assets/logo.svg"
+    "commit": "1234eef6468f4e16555f671cdf1fa194206d73f3",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Neon-Dash/1234eef6468f4e16555f671cdf1fa194206d73f3/assets/logo.svg"
   },
   "preview": {
     "src": "media/Neon-Dash/social-preview.svg",
     "alt": "Neon-Dash social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:75d047812a494a3e7666b3fa373621c59591205affb971404298adfad2e5ec2c",
-    "commit": "874a83628efad49862d2246702112a3eb757c304",
-    "taken_at": "2026-11-21",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Neon-Dash/874a83628efad49862d2246702112a3eb757c304/assets/social-preview.svg"
+    "digest": "sha256:6692c1ba899b051861a5a7fe470fecd4f90880d713601b5623cc0267bce8dd24",
+    "commit": "1234eef6468f4e16555f671cdf1fa194206d73f3",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Neon-Dash/1234eef6468f4e16555f671cdf1fa194206d73f3/assets/social-preview.svg"
   }
 }

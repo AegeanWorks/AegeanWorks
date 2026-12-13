@@ -8,18 +8,18 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:3f7ada28f411ad2f57b738add7381b7ae894385c1704ccba612975c70d7bca14",
-    "commit": "31cbe29617f7682946a804c94955ec64440e6934",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Knot/31cbe29617f7682946a804c94955ec64440e6934/assets/logo.svg"
+    "commit": "064857c17df3edc2cb380ed1af7570e9708d373b",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Knot/064857c17df3edc2cb380ed1af7570e9708d373b/assets/logo.svg"
   },
   "preview": {
     "src": "media/Knot/social-preview.svg",
     "alt": "Knot social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:a98a1e5ca0f2a40b043e52d8f81bf1d59b52a86b05365e46eabdbd5fdbe356cc",
-    "commit": "31cbe29617f7682946a804c94955ec64440e6934",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Knot/31cbe29617f7682946a804c94955ec64440e6934/assets/social-preview.svg"
+    "digest": "sha256:f5e01f65d52c6b0427919b478e327af657a13a80a0f3f58b9a4aa5daee049c13",
+    "commit": "064857c17df3edc2cb380ed1af7570e9708d373b",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Knot/064857c17df3edc2cb380ed1af7570e9708d373b/assets/social-preview.svg"
   }
 }

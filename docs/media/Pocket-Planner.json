@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:08dd9aff277801ffa0cf7f3e8ee851eccd1bf7b6a958e5cc744e9414803a4d67",
-    "commit": "926ee131f7e0547cb5aa6f4dd29bd5129d6a50a0",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Pocket-Planner/926ee131f7e0547cb5aa6f4dd29bd5129d6a50a0/assets/logo.svg"
+    "commit": "a25a8abe7fb46e398dc6c54471e59a2409a76e54",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Pocket-Planner/a25a8abe7fb46e398dc6c54471e59a2409a76e54/assets/logo.svg"
   },
   "preview": {
     "src": "media/Pocket-Planner/social-preview.svg",
@@ -17,9 +17,9 @@
     "width": 1280,
     "height": 640,
     "digest": "sha256:591b0083f3b898c01a72454f21567fe65fde727077c056aee6e27c26090c8225",
-    "commit": "926ee131f7e0547cb5aa6f4dd29bd5129d6a50a0",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Pocket-Planner/926ee131f7e0547cb5aa6f4dd29bd5129d6a50a0/assets/social-preview.svg"
+    "commit": "a25a8abe7fb46e398dc6c54471e59a2409a76e54",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Pocket-Planner/a25a8abe7fb46e398dc6c54471e59a2409a76e54/assets/social-preview.svg"
   },
   "screenshots": []
 }

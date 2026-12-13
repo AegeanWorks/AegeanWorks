@@ -80,9 +80,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:e1983441b8f4ce83743c8052536764aa2451fa41038507e45222238412ad5c4c",
-    "commit": "0610c7a8bde3100e84bf77e9dd69bd698578fc79",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroCore/0610c7a8bde3100e84bf77e9dd69bd698578fc79/assets/logo.jpg"
+    "commit": "5f6b9b90a87eebac88b072c7b7fa763121edfd51",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroCore/5f6b9b90a87eebac88b072c7b7fa763121edfd51/assets/logo.jpg"
   },
   "preview": {
     "src": "media/NeuroCore/social-preview.webp",
@@ -90,8 +90,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:7d802b4c981d13ea1bdf975617c482670cec577adc7b54a7e2771c9b539f3dee",
-    "commit": "0610c7a8bde3100e84bf77e9dd69bd698578fc79",
-    "taken_at": "2026-11-19",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroCore/0610c7a8bde3100e84bf77e9dd69bd698578fc79/assets/social-preview.jpg"
+    "commit": "5f6b9b90a87eebac88b072c7b7fa763121edfd51",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NeuroCore/5f6b9b90a87eebac88b072c7b7fa763121edfd51/assets/social-preview.jpg"
   }
 }

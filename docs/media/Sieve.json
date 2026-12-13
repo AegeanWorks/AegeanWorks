@@ -7,19 +7,19 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:977ca6c44e8d02dfb9c9dc2c6d14248b211e417a463d86cce365b026b70a1c2f",
-    "commit": "96fb4dc37be5936127f203b5986fa92761098349",
-    "taken_at": "2026-11-19",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Sieve/96fb4dc37be5936127f203b5986fa92761098349/assets/logo.svg"
+    "commit": "a47912686025c2f77f7dc21dac5cf1baacc0afbc",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Sieve/a47912686025c2f77f7dc21dac5cf1baacc0afbc/assets/logo.svg"
   },
   "preview": {
     "src": "media/Sieve/social-preview.svg",
     "alt": "Sieve social preview",
     "width": 1280,
     "height": 640,
-    "digest": "sha256:9db59ed14b6f56bd2d2086ce4f23421dc1f077f2abfe5174019b7bf76a14a48d",
-    "commit": "96fb4dc37be5936127f203b5986fa92761098349",
-    "taken_at": "2026-11-19",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Sieve/96fb4dc37be5936127f203b5986fa92761098349/assets/social-preview.svg"
+    "digest": "sha256:3e7f7875504c7c919269f79a9c1bae0404d8ea0353587f25f7ec8524040baa7a",
+    "commit": "a47912686025c2f77f7dc21dac5cf1baacc0afbc",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Sieve/a47912686025c2f77f7dc21dac5cf1baacc0afbc/assets/social-preview.svg"
   },
   "screenshots": []
 }

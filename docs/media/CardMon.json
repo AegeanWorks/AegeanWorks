@@ -21,5 +21,42 @@
     "taken_at": "2026-12-13",
     "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/da24dff48a3f418e4784b8d984701d79e6e73ddf/assets/social-preview.svg"
   },
-  "screenshots": []
+  "screenshots": [
+    {
+      "src": "media/CardMon/2026-12-13-home.webp",
+      "alt": "CardMon screenshot",
+      "caption": "CardMon — 2026 11 14 Home",
+      "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
+      "taken_at": "2026-12-13",
+      "viewport": "",
+      "width": 1440,
+      "height": 900,
+      "digest": "sha256:ad0fb7e71b4d8e136a4ae66dc36db6c4742435f8398478b89d7dee4efba2d4bb",
+      "source": "CardMon screenshot"
+    },
+    {
+      "src": "media/CardMon/2026-12-13-dashboard.webp",
+      "alt": "CardMon screenshot",
+      "caption": "CardMon — 2026 11 19 Dashboard",
+      "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
+      "taken_at": "2026-12-13",
+      "viewport": "",
+      "width": 1440,
+      "height": 900,
+      "digest": "sha256:4ca50b8bbac794f82de80a63b8f31305a56a6deee1652961b0da63eb574723bb",
+      "source": "CardMon screenshot"
+    },
+    {
+      "src": "media/CardMon/2026-12-13-home-before.webp",
+      "alt": "CardMon screenshot",
+      "caption": "CardMon — 2026 11 19 Home Before",
+      "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
+      "taken_at": "2026-12-13",
+      "viewport": "",
+      "width": 1440,
+      "height": 900,
+      "digest": "sha256:45562f09ff0d8b542fea08194a05a0554dcb97e54098cdd545bf1d7cda0d8bfd",
+      "source": "CardMon screenshot"
+    }
+  ]
 }

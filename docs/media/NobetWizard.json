@@ -32,9 +32,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:a1c28cbfc884a49f99bbd06dd620265a6de034f839520b949a2322444b3a4113",
-    "commit": "b005e9e33549c093f0024c17604b82b68601dc88",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NobetWizard/b005e9e33549c093f0024c17604b82b68601dc88/assets/logo.jpg"
+    "commit": "21618ab054d661adf9cc69347b5d8a1d3afb9913",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NobetWizard/21618ab054d661adf9cc69347b5d8a1d3afb9913/assets/logo.jpg"
   },
   "preview": {
     "src": "media/NobetWizard/social-preview.webp",
@@ -42,8 +42,8 @@
     "width": 1200,
     "height": 584,
     "digest": "sha256:67a30f8be4e6c8ce12af9a592e0b10292f70885b10faf75b0533e9eab32da9d3",
-    "commit": "b005e9e33549c093f0024c17604b82b68601dc88",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/NobetWizard/b005e9e33549c093f0024c17604b82b68601dc88/assets/social-preview.jpg"
+    "commit": "21618ab054d661adf9cc69347b5d8a1d3afb9913",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/NobetWizard/21618ab054d661adf9cc69347b5d8a1d3afb9913/assets/social-preview.jpg"
   }
 }

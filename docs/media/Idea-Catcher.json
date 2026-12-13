@@ -7,9 +7,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:1d194d9202ebb62a865bc047ab6f84a5fffd7bf3f737ed7d2f0835b2572f0b83",
-    "commit": "28c77666faf4d3dec6d07420e1fa0e3cf46ed9f0",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Idea-Catcher/28c77666faf4d3dec6d07420e1fa0e3cf46ed9f0/assets/logo.jpg"
+    "commit": "ad050700a84b7e4e1b6d70c6fa3d4ee9a236bfb1",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Idea-Catcher/ad050700a84b7e4e1b6d70c6fa3d4ee9a236bfb1/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Idea-Catcher/social-preview.webp",
@@ -17,9 +17,9 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:9a40ed66d8696323a32d5103ec49100073dafec452d39929f6d5bcbea3c4aed9",
-    "commit": "28c77666faf4d3dec6d07420e1fa0e3cf46ed9f0",
-    "taken_at": "2026-11-22",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Idea-Catcher/28c77666faf4d3dec6d07420e1fa0e3cf46ed9f0/assets/social-preview.png"
+    "commit": "ad050700a84b7e4e1b6d70c6fa3d4ee9a236bfb1",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Idea-Catcher/ad050700a84b7e4e1b6d70c6fa3d4ee9a236bfb1/assets/social-preview.png"
   },
   "screenshots": []
 }

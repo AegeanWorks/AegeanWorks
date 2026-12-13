@@ -8,9 +8,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:401b9d136a2a1a36fde4684c042efbafded2f66a003068dc925c50193b7424c1",
-    "commit": "f80efcad6bd7217a548a9179154eacd052f5ff83",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Assay/f80efcad6bd7217a548a9179154eacd052f5ff83/assets/logo.jpg"
+    "commit": "5f72e0b6a410d86adf001dd32ab7c8ccc4f39a6e",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Assay/5f72e0b6a410d86adf001dd32ab7c8ccc4f39a6e/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Assay/social-preview.webp",
@@ -18,8 +18,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:276248c124c796f81ff16c3a676fe1e62009d1ddb0d790d39d687c415984f040",
-    "commit": "f80efcad6bd7217a548a9179154eacd052f5ff83",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Assay/f80efcad6bd7217a548a9179154eacd052f5ff83/assets/social-preview.png"
+    "commit": "5f72e0b6a410d86adf001dd32ab7c8ccc4f39a6e",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Assay/5f72e0b6a410d86adf001dd32ab7c8ccc4f39a6e/assets/social-preview.png"
   }
 }

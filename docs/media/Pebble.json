@@ -8,9 +8,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:7485517c90593247feb8d77c4ce7029e79b38f8920f08f08c5be93ac16c87df0",
-    "commit": "1ab14baf1a355a0c147b846add7212bbd0ceda41",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Pebble/1ab14baf1a355a0c147b846add7212bbd0ceda41/assets/logo.jpg"
+    "commit": "d0cbeaea80ff68ae6bcd9024f8e9ca854c712945",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Pebble/d0cbeaea80ff68ae6bcd9024f8e9ca854c712945/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Pebble/social-preview.webp",
@@ -18,8 +18,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:bb1f4f88c556899ad3d9b128b2f7287c555123ae870f59479cf18ea2a47daadf",
-    "commit": "1ab14baf1a355a0c147b846add7212bbd0ceda41",
-    "taken_at": "2026-11-16",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Pebble/1ab14baf1a355a0c147b846add7212bbd0ceda41/assets/social-preview.png"
+    "commit": "d0cbeaea80ff68ae6bcd9024f8e9ca854c712945",
+    "taken_at": "2026-12-13",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Pebble/d0cbeaea80ff68ae6bcd9024f8e9ca854c712945/assets/social-preview.png"
   }
 }
