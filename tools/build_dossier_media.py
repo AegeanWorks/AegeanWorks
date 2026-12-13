@@ -710,7 +710,7 @@ def add_screenshots(repo: dict, commit: str) -> list[str]:
                 "width": width,
                 "height": height,
                 "digest": digest(payload),
-                "source": f"{name}:{path}",
+                "source": f"{name} screenshot",
             }
         )
         known.add(path)

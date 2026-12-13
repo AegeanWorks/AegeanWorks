@@ -32,7 +32,7 @@
       "width": 1440,
       "height": 900,
       "digest": "sha256:a98d79d536640f2a06625cfe1ab43cb5a065c44310f788611ee4f1ffb70db3e7",
-      "source": "Keystone:assets/screenshots/2026-11-03-console.png"
+      "source": "Keystone screenshot"
     },
     {
       "src": "media/Keystone/2026-11-08-hud.webp",
@@ -44,7 +44,7 @@
       "width": 960,
       "height": 540,
       "digest": "sha256:c5ed674fb7f5844d97eeddf295abf85a19fb09990d0a141875793eea668b0e70",
-      "source": "Keystone:assets/screenshots/2026-11-03-hud.png"
+      "source": "Keystone screenshot"
     }
   ]
 }
