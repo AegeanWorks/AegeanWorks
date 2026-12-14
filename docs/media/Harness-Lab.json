@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:6c219cb90d83f6e689f89bdbb8ca0ac9f00fa73f01f77f671506f5977bbf0b8b",
-    "commit": "76e3da6f7b0720e919dd1b3277745670bbb2dffb",
-    "taken_at": "2026-12-13",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Harness-Lab/76e3da6f7b0720e919dd1b3277745670bbb2dffb/assets/logo.svg"
+    "commit": "6aee1f194eaceca46a5e8916967fe17462654b8c",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Harness-Lab/6aee1f194eaceca46a5e8916967fe17462654b8c/assets/logo.svg"
   },
   "preview": {
     "src": "media/Harness-Lab/social-preview.svg",
@@ -17,9 +17,9 @@
     "width": 1280,
     "height": 640,
     "digest": "sha256:7903200709f42562085f36e896057d1efa4a38db3455f2557da35bfd510eaa7e",
-    "commit": "76e3da6f7b0720e919dd1b3277745670bbb2dffb",
-    "taken_at": "2026-12-13",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Harness-Lab/76e3da6f7b0720e919dd1b3277745670bbb2dffb/assets/social-preview.svg"
+    "commit": "6aee1f194eaceca46a5e8916967fe17462654b8c",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Harness-Lab/6aee1f194eaceca46a5e8916967fe17462654b8c/assets/social-preview.svg"
   },
   "screenshots": []
 }

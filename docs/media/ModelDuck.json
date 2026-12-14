@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:de74f5bd2344a2bd7fb06894ea3bd95567b30f8418b8239006c384f4c80b881d",
-    "commit": "de7ba6ca2f37b60ef67150fd3dadb02ff65e8d20",
-    "taken_at": "2026-11-30",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/ModelDuck/de7ba6ca2f37b60ef67150fd3dadb02ff65e8d20/assets/logo.svg"
+    "commit": "e77c8d401d0c270d0c7d2b266947497262d60b8f",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/ModelDuck/e77c8d401d0c270d0c7d2b266947497262d60b8f/assets/logo.svg"
   },
   "preview": {
     "src": "media/ModelDuck/social-preview.webp",
@@ -17,9 +17,9 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:5e448f466a3822adb39437bddf9de8f0274925931fbfc027d3d55a2a691c7734",
-    "commit": "de7ba6ca2f37b60ef67150fd3dadb02ff65e8d20",
-    "taken_at": "2026-11-30",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/ModelDuck/de7ba6ca2f37b60ef67150fd3dadb02ff65e8d20/assets/social-preview.png"
+    "commit": "e77c8d401d0c270d0c7d2b266947497262d60b8f",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/ModelDuck/e77c8d401d0c270d0c7d2b266947497262d60b8f/assets/social-preview.png"
   },
   "screenshots": [
     {

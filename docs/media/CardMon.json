@@ -7,9 +7,9 @@
     "width": 512,
     "height": 512,
     "digest": "sha256:179016d18c98a655999a5c7f6a0f970f8ec8b4647c4a81eb4d8909641d69de1a",
-    "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
-    "taken_at": "2026-12-13",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/da24dff48a3f418e4784b8d984701d79e6e73ddf/assets/logo.svg"
+    "commit": "2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99/assets/logo.svg"
   },
   "preview": {
     "src": "media/CardMon/social-preview.svg",
@@ -17,9 +17,9 @@
     "width": 1280,
     "height": 640,
     "digest": "sha256:da7074e6ef3fe84d279e859677eccf8aff4032f7dbb807669dae95871b9922f7",
-    "commit": "da24dff48a3f418e4784b8d984701d79e6e73ddf",
-    "taken_at": "2026-12-13",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/da24dff48a3f418e4784b8d984701d79e6e73ddf/assets/social-preview.svg"
+    "commit": "2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/CardMon/2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99/assets/social-preview.svg"
   },
   "screenshots": [
     {
@@ -56,6 +56,42 @@
       "width": 1440,
       "height": 900,
       "digest": "sha256:45562f09ff0d8b542fea08194a05a0554dcb97e54098cdd545bf1d7cda0d8bfd",
+      "source": "CardMon screenshot"
+    },
+    {
+      "src": "media/CardMon/2026-12-14-advisor-clock-after.webp",
+      "alt": "CardMon screenshot",
+      "caption": "CardMon — 2026 11 20 Advisor Clock After",
+      "commit": "2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99",
+      "taken_at": "2026-12-14",
+      "viewport": "",
+      "width": 1440,
+      "height": 900,
+      "digest": "sha256:83608b985d8936da00e85b5139d555a025e01b753bb9d89e2c71f273153af465",
+      "source": "CardMon screenshot"
+    },
+    {
+      "src": "media/CardMon/2026-12-14-advisor-icons-after.webp",
+      "alt": "CardMon screenshot",
+      "caption": "CardMon — 2026 11 20 Advisor Icons After",
+      "commit": "2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99",
+      "taken_at": "2026-12-14",
+      "viewport": "",
+      "width": 1440,
+      "height": 900,
+      "digest": "sha256:0756e7349ea2ca1c20d20b346fe871fbc03d24ede4959a5bc3ced2f3212c0da8",
+      "source": "CardMon screenshot"
+    },
+    {
+      "src": "media/CardMon/2026-12-14-analytics-before2.webp",
+      "alt": "CardMon screenshot",
+      "caption": "CardMon — 2026 11 20 Analytics Before2",
+      "commit": "2f3b558bf01c8a11f3aac1d6b4b2c9672f365c99",
+      "taken_at": "2026-12-14",
+      "viewport": "",
+      "width": 1440,
+      "height": 900,
+      "digest": "sha256:dda533e5c0e1a5ebe68e408a550f0827ed612fafc817fcc7b6b88cf50281fb44",
       "source": "CardMon screenshot"
     }
   ]

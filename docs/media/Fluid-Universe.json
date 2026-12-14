@@ -8,9 +8,9 @@
     "width": 256,
     "height": 256,
     "digest": "sha256:a99377d4a9749c78d0f5a2ce1f69910370ef8f7c02cdd9342603077bf734afab",
-    "commit": "0fa7ccc92a021437dec17bf51030133a0e881ede",
-    "taken_at": "2026-12-13",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Fluid-Universe/0fa7ccc92a021437dec17bf51030133a0e881ede/assets/logo.jpg"
+    "commit": "8d1c5f97981b8a6e08a06de98fef82bea833355a",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Fluid-Universe/8d1c5f97981b8a6e08a06de98fef82bea833355a/assets/logo.jpg"
   },
   "preview": {
     "src": "media/Fluid-Universe/social-preview.webp",
@@ -18,8 +18,8 @@
     "width": 1200,
     "height": 600,
     "digest": "sha256:fff576170c562b0b25615e6882f6d4dd15f91b55a206bfd3ffcace70477eb996",
-    "commit": "0fa7ccc92a021437dec17bf51030133a0e881ede",
-    "taken_at": "2026-12-13",
-    "source": "https://raw.githubusercontent.com/AegeanWorks/Fluid-Universe/0fa7ccc92a021437dec17bf51030133a0e881ede/assets/social-preview.png"
+    "commit": "8d1c5f97981b8a6e08a06de98fef82bea833355a",
+    "taken_at": "2026-12-14",
+    "source": "https://raw.githubusercontent.com/AegeanWorks/Fluid-Universe/8d1c5f97981b8a6e08a06de98fef82bea833355a/assets/social-preview.png"
   }
 }
